@@ -10,7 +10,7 @@ I’m a CSE student in Bengaluru. I’m interested in how software works behind 
 
 [**Launch Certificate Studio**](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/) · [Explore my repositories](https://github.com/Vignesh1231234?tab=repositories)
 
-![Neon light tracing an orbital path through a wireframe field](./neon-orbit.svg)
+![Chrome satellites orbit a faceted neon core](./chrome-orbits.svg)
 
 </div>
 
@@ -23,6 +23,12 @@ Certificate Studio is a browser-based editor for updating recipient names on cer
 - **Finish in the browser.** Preview the result, download a PNG, or save the selected page as a PDF through the print dialog.
 
 **[Try the live editor](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/)** · [Read the source and documentation](https://github.com/Vignesh1231234/certificate-studio)
+
+<div align="center">
+
+![Neon racers move across a perspective grid](./transit-grid.svg)
+
+</div>
 
 ## ◈ Project lab
 
@@ -37,6 +43,12 @@ This project explores how features from Windows executable headers can be used t
 This project uses a Wasserstein GAN to generate synthetic brain MRI images from the BraTS 2020 dataset for data augmentation. It brings together image preprocessing, normalization, and generative modeling in a notebook workflow.
 
 [Explore the MRI augmentation project](https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN)
+
+<div align="center">
+
+![Floating chrome prisms sweep through a field of sparks](./prism-stream.svg)
+
+</div>
 
 ## What I’m exploring
 
@@ -59,7 +71,7 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 <div align="center">
 
-![A lime and violet signal traveling through a chrome circuit](./signal-trace.svg)
+![Glowing packets race through a violet circuit](./signal-relay.svg)
 
 **Vignesh V · Bengaluru, India**
 
