@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-![Vignesh V in 3D chrome lettering with neon-lime and violet lighting](./vignesh-chrome-banner.png)
+![Vignesh V in animated 3D chrome with sweeping light and neon sparks](./vignesh-live-banner.svg)
 
 # Vignesh V
 
