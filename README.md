@@ -14,6 +14,30 @@ I’m a CSE student in Bengaluru. I’m interested in how software works behind 
 
 </div>
 
+## Neural-OS Developer Terminal
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/developer-terminal-static.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal/developer-terminal-light.svg">
+  <img src="./assets/terminal/developer-terminal.svg" alt="Neural-OS, Vignesh V’s animated developer terminal. It showcases his bio, stack, projects, and public GitHub stats. The neural network is a decorative simulation.">
+</picture>
+
+[Open full size](./assets/terminal/developer-terminal.svg) · [Animated GIF](./assets/terminal/developer-terminal.gif) · [Static version](./assets/terminal/developer-terminal-static.svg)
+
+<details>
+<summary>Read the terminal transcript</summary>
+
+- **Identity:** Vignesh V, CSE student in Bengaluru. I focus on backend development, cybersecurity, software engineering, and applied AI.
+- **Stack:** Python, JavaScript, TypeScript, Next.js, Tailwind CSS, HTML/CSS, scikit-learn, Wasserstein GANs, OpenAI-compatible APIs, Git, SQLite, Jupyter, and PDF.js. My security projects explore PE file analysis and TLS and HTTP auditing.
+- **Projects:** [Parallax Loom](https://github.com/Vignesh1231234/parallax-loom) is a local-first AI decision lab. [Cybersecurity Vulnerability Scanner](https://github.com/Vignesh1231234/Cybersecurity-Vulnerability-Scanner) supports authorized security audits. [Malware Detection Using AI](https://github.com/Vignesh1231234/Malware-Detection-Using-AI) compares classifiers for executable files. [Certificate Studio](https://github.com/Vignesh1231234/certificate-studio) edits PDFs and images in the browser.
+- **GitHub activity:** The terminal displays a dated public snapshot of repositories, followers, stars, and forks from the GitHub REST API. Stars and forks are summed across owned public repositories. The scheduled workflow updates the snapshot daily.
+- **System online. Developer mode active.** Building the future, one commit at a time.
+
+The boot messages, command execution, and neural core are decorative. The terminal uses no executable scripts on the profile.
+
+</details>
+
+
 ## ⚡ Featured build · Certificate Studio
 
 Certificate Studio is a browser-based editor for updating recipient names on certificates or creating new ones from a template. Its main workflow is simple: upload a PDF or image, draw a box around the old name, and see the replacement as you type.
