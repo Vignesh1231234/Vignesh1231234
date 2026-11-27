@@ -1,0 +1,34 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150">
+<title>Neon orbital paths</title>
+<defs>
+<linearGradient id="frame"><stop stop-color="#a7f918"/><stop offset=".49" stop-color="#171929"/><stop offset="1" stop-color="#a87aff"/></linearGradient>
+<linearGradient id="trail"><stop stop-color="#96f500"/><stop offset=".55" stop-color="#e8eeff"/><stop offset="1" stop-color="#a76dff"/></linearGradient>
+<radialGradient id="core"><stop stop-color="#e7f0ff"/><stop offset=".36" stop-color="#7d83a7"/><stop offset="1" stop-color="#0b0d17"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#26263b" stroke-width=".7"/></pattern>
+<clipPath id="crop"><rect x="1" y="1" width="958" height="148" rx="18"/></clipPath>
+</defs>
+<style>
+.comet{stroke-dasharray:94 1600;animation:orbit 6s linear infinite}
+.echo{stroke-dasharray:47 1600;animation:orbit 8s linear infinite reverse}
+.core{transform-origin:480px 75px;animation:pulse 3s ease-in-out infinite}
+@keyframes orbit{to{stroke-dashoffset:-1694}}
+@keyframes pulse{50%{transform:scale(1.10);opacity:.72}}
+@media(prefers-reduced-motion:reduce){.comet,.echo,.core{animation:none}}
+</style>
+<rect x="1" y="1" width="958" height="148" rx="18" fill="#090a10" stroke="url(#frame)"/>
+<g clip-path="url(#crop)">
+<rect width="960" height="150" fill="url(#grid)" opacity=".67"/>
+<path d="M0 112L157 45H315M960 38L804 107H646" fill="none" stroke="url(#frame)" opacity=".9"/>
+<path d="M0 127L162 58H279M960 25L798 94H681" fill="none" stroke="#4d3d73" opacity=".6"/>
+<g fill="none" transform="rotate(-8 480 75)">
+<ellipse cx="480" cy="75" rx="333" ry="26" stroke="#625886" stroke-width="1.2"/>
+<ellipse class="comet" cx="480" cy="75" rx="333" ry="26" pathLength="1694" stroke="url(#trail)" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g fill="none" transform="rotate(8 480 75)">
+<ellipse cx="480" cy="75" rx="313" ry="21" stroke="#68714a" stroke-width="1.2"/>
+<ellipse class="echo" cx="480" cy="75" rx="313" ry="21" pathLength="1647" stroke="#bb9aff" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g class="core"><path d="M480 39L515 64L504 101L480 113L456 101L445 64Z" fill="url(#core)" stroke="#d8e1fd"/><path d="M480 39V113M445 64L480 80L515 64M456 101L480 80L504 101" fill="none" stroke="#c4abff" opacity=".83"/></g>
+<g fill="#b8fc49"><circle cx="124" cy="75" r="2"/><circle cx="299" cy="45" r="2"/><circle cx="816" cy="105" r="2"/></g>
+<g fill="#b793ff"><circle cx="90" cy="99" r="2"/><circle cx="667" cy="107" r="2"/><circle cx="875" cy="63" r="2"/></g>
+</g></svg>

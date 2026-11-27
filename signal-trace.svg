@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="62" viewBox="0 0 960 62">
+<title>Neon circuit signal</title><defs><linearGradient id="s"><stop stop-color="#b7ff38"/><stop offset=".5" stop-color="#f1f4ff"/><stop offset="1" stop-color="#965bff"/></linearGradient></defs>
+<style>
+.signal{stroke-dasharray:100 900;animation:travel 4.8s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-1000}}
+@media(prefers-reduced-motion:reduce){.signal{animation:none}}
+</style>
+<rect x="1" y="1" width="958" height="60" rx="14" fill="#0a0b12" stroke="#333146"/>
+<path d="M22 31H179L194 43H330L348 22H424L443 31H513L534 20H604L625 43H762L780 31H938" fill="none" stroke="#4f4b68" stroke-width="2"/>
+<path class="signal" d="M22 31H179L194 43H330L348 22H424L443 31H513L534 20H604L625 43H762L780 31H938" pathLength="1000" fill="none" stroke="url(#s)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="22" cy="31" r="4" fill="#b7ff38"/><circle cx="938" cy="31" r="4" fill="#965bff"/>
+</svg>
