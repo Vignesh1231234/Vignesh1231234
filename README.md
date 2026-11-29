@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./assets/profile/neon-horizon.svg" alt="Vignesh V — animated neon horizon with rotating rings, light trails, and a perspective grid" width="100%">
+<img src="./assets/profile/neon-horizon-v2.svg" alt="Vignesh V — animated neon horizon with rotating rings, light trails, and a perspective grid" width="100%">
+
+[Still version](./assets/profile/neon-horizon-static.svg)
 
 ![Matrix code rain - crazy animation](./matrix-rain.svg)
 
