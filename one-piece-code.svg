@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="One Piece coding - pirate ship sailing through code">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1929"/>
+      <stop offset="100%" stop-color="#1a0b2e"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="260" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="30" r="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="50" r="1.2"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="25" r="0.9"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="35" r="1.1"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="55" r="1.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="20" r="0.8"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- moon -->
+  <circle cx="780" cy="60" r="28" fill="#fde68a" opacity="0.9" filter="url(#glow)"/>
+  <circle cx="770" cy="52" r="6" fill="#fbbf24" opacity="0.4"/>
+
+  <!-- sea -->
+  <rect x="0" y="170" width="900" height="90" fill="url(#sea)"/>
+  <!-- waves -->
+  <g stroke="#22D3EE" stroke-width="1.5" fill="none" opacity="0.5">
+    <path d="M0 180 Q 45 170 90 180 T 180 180 T 270 180 T 360 180 T 450 180 T 540 180 T 630 180 T 720 180 T 810 180 T 900 180">
+      <animate attributeName="d" values="M0 180 Q 45 170 90 180 T 180 180 T 270 180 T 360 180 T 450 180 T 540 180 T 630 180 T 720 180 T 810 180 T 900 180;M0 180 Q 45 190 90 180 T 180 180 T 270 180 T 360 180 T 450 180 T 540 180 T 630 180 T 720 180 T 810 180 T 900 180;M0 180 Q 45 170 90 180 T 180 180 T 270 180 T 360 180 T 450 180 T 540 180 T 630 180 T 720 180 T 810 180 T 900 180" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- pirate ship -->
+  <g transform="translate(200,150)">
+    <!-- hull -->
+    <path d="M -70 0 Q -60 25 0 30 Q 60 25 70 0 Z" fill="#7c3aed" stroke="#A78BFA" stroke-width="2"/>
+    <!-- deck -->
+    <rect x="-60" y="-8" width="120" height="10" rx="3" fill="#4c1d95"/>
+    <!-- mast -->
+    <line x1="0" y1="-8" x2="0" y2="-90" stroke="#fde68a" stroke-width="3"/>
+    <!-- sail -->
+    <path d="M 0 -85 Q 45 -60 40 -20 L 0 -15 Z" fill="#f8fafc" stroke="#22D3EE" stroke-width="1.5" opacity="0.9">
+      <animate attributeName="d" values="M 0 -85 Q 45 -60 40 -20 L 0 -15 Z;M 0 -85 Q 50 -55 45 -15 L 0 -15 Z;M 0 -85 Q 45 -60 40 -20 L 0 -15 Z" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <!-- straw hat (on mast top) -->
+    <ellipse cx="0" cy="-95" rx="18" ry="6" fill="#facc15" stroke="#000" stroke-width="1.5"/>
+    <rect x="-6" y="-105" width="12" height="10" rx="2" fill="#facc15" stroke="#000" stroke-width="1.5"/>
+    <!-- pirate flag -->
+    <rect x="2" y="-95" width="22" height="14" fill="#000" stroke="#ef4444" stroke-width="1"/>
+    <text x="13" y="-84" text-anchor="middle" font-size="9" fill="#ef4444">☠</text>
+    <!-- code on sail -->
+    <text x="15" y="-50" font-family="monospace" font-size="8" fill="#0B1020" opacity="0.7">{'{ }'}</text>
+    <!-- bobbing -->
+    <animateTransform attributeName="transform" type="translate" values="200,150; 200,145; 200,150" dur="2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- code rain (right side) -->
+  <g font-family="monospace" font-size="11" fill="#22D3EE" opacity="0.35">
+    <text x="520" y="0">0101 1010 0110 1001<animate attributeName="y" from="-260" to="260" dur="3.5s" repeatCount="indefinite"/></text>
+    <text x="580" y="-100">1010 0101 1100 0011<animate attributeName="y" from="-360" to="260" dur="4.2s" repeatCount="indefinite"/></text>
+    <text x="640" y="-180">0110 1001 0101 1010<animate attributeName="y" from="-440" to="260" dur="3.0s" repeatCount="indefinite"/></text>
+    <text x="700" y="-60">1001 0110 1010 0101<animate attributeName="y" from="-320" to="260" dur="4.8s" repeatCount="indefinite"/></text>
+    <text x="760" y="-140">0101 1010 0110 1001<animate attributeName="y" from="-400" to="260" dur="3.2s" repeatCount="indefinite"/></text>
+    <text x="820" y="-200">1010 0101 1100 0011<animate attributeName="y" from="-460" to="260" dur="4.5s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- treasure chest -->
+  <g transform="translate(700,185)">
+    <rect x="-25" y="-12" width="50" height="22" rx="3" fill="#92400e" stroke="#facc15" stroke-width="2"/>
+    <rect x="-25" y="-12" width="50" height="8" rx="3" fill="#b45309"/>
+    <circle cx="0" cy="-4" r="3" fill="#facc15"/>
+    <animateTransform attributeName="transform" type="translate" values="700,185; 700,180; 700,185" dur="2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- title -->
+  <text x="450" y="40" text-anchor="middle" font-family="monospace" font-size="22" font-weight="900" fill="#facc15" filter="url(#glow)" letter-spacing="4">
+    ONE PIECE · CODE
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+  </text>
+  <text x="450" y="62" text-anchor="middle" font-family="monospace" font-size="11" fill="#A78BFA" letter-spacing="3">SET SAIL · WRITE CODE · FIND TREASURE</text>
+</svg>
