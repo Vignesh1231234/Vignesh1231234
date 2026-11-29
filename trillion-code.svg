@@ -1,87 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Trillion lines of code - being written at once">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Trillion lines of code - being typed at once">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#000500"/>
-      <stop offset="100%" stop-color="#001a00"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#050814"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feGaussianBlur stdDeviation="2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <clipPath id="codeClip">
+      <rect x="20" y="20" width="1160" height="380" rx="8"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#bg)"/>
 
-  <!-- dense code rain - many columns -->
-  <g font-family="monospace" font-size="11" fill="#22c55e" filter="url(#glow)" opacity="0.85">
-    <!-- 40 columns -->
-    <text x="10" y="0">01010101010101010101<animate attributeName="y" from="-300" to="300" dur="1.8s" repeatCount="indefinite"/></text>
-    <text x="35" y="-60">10101010101010101010<animate attributeName="y" from="-360" to="300" dur="2.1s" repeatCount="indefinite"/></text>
-    <text x="60" y="-120">01100110011001100110<animate attributeName="y" from="-420" to="300" dur="1.5s" repeatCount="indefinite"/></text>
-    <text x="85" y="-30">11001100110011001100<animate attributeName="y" from="-330" to="300" dur="2.4s" repeatCount="indefinite"/></text>
-    <text x="110" y="-180">00110011001100110011<animate attributeName="y" from="-480" to="300" dur="1.7s" repeatCount="indefinite"/></text>
-    <text x="135" y="-90">10011001100110011001<animate attributeName="y" from="-390" to="300" dur="2.3s" repeatCount="indefinite"/></text>
-    <text x="160" y="-150">01101001011010010110<animate attributeName="y" from="-450" to="300" dur="1.9s" repeatCount="indefinite"/></text>
-    <text x="185" y="-40">10010110100101101001<animate attributeName="y" from="-340" to="300" dur="2.6s" repeatCount="indefinite"/></text>
-    <text x="210" y="-200">01101001011010010110<animate attributeName="y" from="-500" to="300" dur="1.6s" repeatCount="indefinite"/></text>
-    <text x="235" y="-70">10010110100101101001<animate attributeName="y" from="-370" to="300" dur="2.2s" repeatCount="indefinite"/></text>
-    <text x="260" y="-130">01100110011001100110<animate attributeName="y" from="-430" to="300" dur="1.8s" repeatCount="indefinite"/></text>
-    <text x="285" y="-20">11001100110011001100<animate attributeName="y" from="-320" to="300" dur="2.5s" repeatCount="indefinite"/></text>
-    <text x="310" y="-170">00110011001100110011<animate attributeName="y" from="-470" to="300" dur="1.7s" repeatCount="indefinite"/></text>
-    <text x="335" y="-100">10011001100110011001<animate attributeName="y" from="-400" to="300" dur="2.4s" repeatCount="indefinite"/></text>
-    <text x="360" y="-160">01101001011010010110<animate attributeName="y" from="-460" to="300" dur="1.9s" repeatCount="indefinite"/></text>
-    <text x="385" y="-50">10010110100101101001<animate attributeName="y" from="-350" to="300" dur="2.7s" repeatCount="indefinite"/></text>
-    <text x="410" y="-210">01101001011010010110<animate attributeName="y" from="-510" to="300" dur="1.5s" repeatCount="indefinite"/></text>
-    <text x="435" y="-80">10010110100101101001<animate attributeName="y" from="-380" to="300" dur="2.3s" repeatCount="indefinite"/></text>
-    <text x="460" y="-140">01100110011001100110<animate attributeName="y" from="-440" to="300" dur="2.0s" repeatCount="indefinite"/></text>
-    <text x="485" y="-20">11001100110011001100<animate attributeName="y" from="-320" to="300" dur="2.6s" repeatCount="indefinite"/></text>
-    <text x="510" y="-180">00110011001100110011<animate attributeName="y" from="-480" to="300" dur="1.6s" repeatCount="indefinite"/></text>
-    <text x="535" y="-110">10011001100110011001<animate attributeName="y" from="-410" to="300" dur="2.4s" repeatCount="indefinite"/></text>
-    <text x="560" y="-170">01101001011010010110<animate attributeName="y" from="-470" to="300" dur="1.9s" repeatCount="indefinite"/></text>
-    <text x="585" y="-60">10010110100101101001<animate attributeName="y" from="-360" to="300" dur="2.7s" repeatCount="indefinite"/></text>
-    <text x="610" y="-220">01101001011010010110<animate attributeName="y" from="-520" to="300" dur="1.5s" repeatCount="indefinite"/></text>
-    <text x="635" y="-90">10010110100101101001<animate attributeName="y" from="-390" to="300" dur="2.3s" repeatCount="indefinite"/></text>
-    <text x="660" y="-150">01100110011001100110<animate attributeName="y" from="-450" to="300" dur="2.0s" repeatCount="indefinite"/></text>
-    <text x="685" y="-30">11001100110011001100<animate attributeName="y" from="-330" to="300" dur="2.6s" repeatCount="indefinite"/></text>
-    <text x="710" y="-190">00110011001100110011<animate attributeName="y" from="-490" to="300" dur="1.6s" repeatCount="indefinite"/></text>
-    <text x="735" y="-100">10011001100110011001<animate attributeName="y" from="-400" to="300" dur="2.4s" repeatCount="indefinite"/></text>
-    <text x="760" y="-160">01101001011010010110<animate attributeName="y" from="-460" to="300" dur="1.9s" repeatCount="indefinite"/></text>
-    <text x="785" y="-50">10010110100101101001<animate attributeName="y" from="-350" to="300" dur="2.7s" repeatCount="indefinite"/></text>
-    <text x="810" y="-210">01101001011010010110<animate attributeName="y" from="-510" to="300" dur="1.5s" repeatCount="indefinite"/></text>
-    <text x="835" y="-80">10010110100101101001<animate attributeName="y" from="-380" to="300" dur="2.3s" repeatCount="indefinite"/></text>
-    <text x="860" y="-140">01100110011001100110<animate attributeName="y" from="-440" to="300" dur="2.0s" repeatCount="indefinite"/></text>
-    <text x="885" y="-20">11001100110011001100<animate attributeName="y" from="-320" to="300" dur="2.6s" repeatCount="indefinite"/></text>
-    <text x="910" y="-180">00110011001100110011<animate attributeName="y" from="-480" to="300" dur="1.6s" repeatCount="indefinite"/></text>
-    <text x="935" y="-100">10011001100110011001<animate attributeName="y" from="-400" to="300" dur="2.4s" repeatCount="indefinite"/></text>
-    <text x="960" y="-160">01101001011010010110<animate attributeName="y" from="-460" to="300" dur="1.9s" repeatCount="indefinite"/></text>
-    <text x="985" y="-50">10010110100101101001<animate attributeName="y" from="-350" to="300" dur="2.7s" repeatCount="indefinite"/></text>
-    <text x="1010" y="-210">01101001011010010110<animate attributeName="y" from="-510" to="300" dur="1.5s" repeatCount="indefinite"/></text>
-    <text x="1035" y="-80">10010110100101101001<animate attributeName="y" from="-380" to="300" dur="2.3s" repeatCount="indefinite"/></text>
-    <text x="1060" y="-140">01100110011001100110<animate attributeName="y" from="-440" to="300" dur="2.0s" repeatCount="indefinite"/></text>
-    <text x="1085" y="-20">11001100110011001100<animate attributeName="y" from="-320" to="300" dur="2.6s" repeatCount="indefinite"/></text>
-    <text x="1110" y="-180">00110011001100110011<animate attributeName="y" from="-480" to="300" dur="1.6s" repeatCount="indefinite"/></text>
-    <text x="1135" y="-100">10011001100110011001<animate attributeName="y" from="-400" to="300" dur="2.4s" repeatCount="indefinite"/></text>
-    <text x="1160" y="-160">01101001011010010110<animate attributeName="y" from="-460" to="300" dur="1.9s" repeatCount="indefinite"/></text>
-    <text x="1185" y="-50">10010110100101101001<animate attributeName="y" from="-350" to="300" dur="2.7s" repeatCount="indefinite"/></text>
+  <!-- editor chrome -->
+  <rect x="20" y="20" width="1160" height="30" rx="8" fill="#1f2937"/>
+  <circle cx="42" cy="35" r="5" fill="#ef4444"/>
+  <circle cx="60" cy="35" r="5" fill="#f59e0b"/>
+  <circle cx="78" cy="35" r="5" fill="#22c55e"/>
+  <text x="100" y="40" font-family="monospace" font-size="11" fill="#9ca3af">trillion_lines.py — being written at once</text>
+  <text x="1160" y="40" text-anchor="end" font-family="monospace" font-size="11" fill="#22c55e">● LIVE</text>
+
+  <!-- line numbers column -->
+  <g font-family="monospace" font-size="11" fill="#4b5563" opacity="0.6">
+    <text x="30" y="68">1</text><text x="30" y="86">2</text><text x="30" y="104">3</text><text x="30" y="122">4</text>
+    <text x="30" y="140">5</text><text x="30" y="158">6</text><text x="30" y="176">7</text><text x="30" y="194">8</text>
+    <text x="30" y="212">9</text><text x="30" y="230">10</text><text x="30" y="248">11</text><text x="30" y="266">12</text>
+    <text x="30" y="284">13</text><text x="30" y="302">14</text><text x="30" y="320">15</text><text x="30" y="338">16</text>
+    <text x="30" y="356">17</text><text x="30" y="374">18</text><text x="30" y="392">19</text>
   </g>
 
-  <!-- center counter -->
-  <g filter="url(#glow)">
-    <text x="600" y="135" text-anchor="middle" font-family="monospace" font-size="46" font-weight="900" fill="#22c55e">
-      1,000,000,000,000
-      <animate attributeName="opacity" values="1;0.5;1" dur="0.8s" repeatCount="indefinite"/>
+  <!-- code lines: each fades/slides in rapidly, staggered -->
+  <g font-family="monospace" font-size="12" clip-path="url(#codeClip)" filter="url(#glow)">
+    <text x="60" y="68" fill="#A78BFA" opacity="0">
+      import numpy as np
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0s" fill="freeze"/>
     </text>
-    <text x="600" y="170" text-anchor="middle" font-family="monospace" font-size="16" fill="#A78BFA" letter-spacing="6">
-      LINES OF CODE · BEING WRITTEN
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.2s" repeatCount="indefinite"/>
+    <text x="60" y="86" fill="#22c55e" opacity="0">
+      from trillion import codegen
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.08s" fill="freeze"/>
     </text>
-    <text x="600" y="200" text-anchor="middle" font-family="monospace" font-size="12" fill="#22D3EE">
-      {'{'} while(true) { write(); } {'}'}
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.0s" repeatCount="indefinite"/>
+    <text x="60" y="104" fill="#9ca3af" opacity="0">
+      # generating 1,000,000,000,000 lines
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.16s" fill="freeze"/>
+    </text>
+    <text x="60" y="122" fill="#e5e7eb" opacity="0">
+      def write_code(n):
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.24s" fill="freeze"/>
+    </text>
+    <text x="60" y="140" fill="#e5e7eb" opacity="0">
+        for i in range(n):
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.32s" fill="freeze"/>
+    </text>
+    <text x="60" y="158" fill="#22D3EE" opacity="0">
+            emit(f"line_{i}: x = {i*i}")
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.40s" fill="freeze"/>
+    </text>
+    <text x="60" y="176" fill="#e5e7eb" opacity="0">
+        return i
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.48s" fill="freeze"/>
+    </text>
+    <text x="60" y="194" fill="#A78BFA" opacity="0">
+      async def stream():
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.56s" fill="freeze"/>
+    </text>
+    <text x="60" y="212" fill="#e5e7eb" opacity="0">
+        async for chunk in codegen(10**12):
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.64s" fill="freeze"/>
+    </text>
+    <text x="60" y="230" fill="#22D3EE" opacity="0">
+            await write(chunk)
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.72s" fill="freeze"/>
+    </text>
+    <text x="60" y="248" fill="#A78BFA" opacity="0">
+      class TrillionWriter:
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.80s" fill="freeze"/>
+    </text>
+    <text x="60" y="266" fill="#e5e7eb" opacity="0">
+        def __init__(self): self.n = 0
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.88s" fill="freeze"/>
+    </text>
+    <text x="60" y="284" fill="#22c55e" opacity="0">
+      # all lines written simultaneously
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.96s" fill="freeze"/>
+    </text>
+    <text x="60" y="302" fill="#e5e7eb" opacity="0">
+      print("done: 1,000,000,000,000")
+      <animate attributeName="opacity" values="0;1" dur="0.15s" begin="1.04s" fill="freeze"/>
+    </text>
+    <!-- second wave (loop) -->
+    <text x="60" y="320" fill="#A78BFA" opacity="0">
+      import numpy as np
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.95;1" dur="2.2s" begin="1.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="338" fill="#22c55e" opacity="0">
+      from trillion import codegen
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.95;1" dur="2.2s" begin="1.28s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="356" fill="#9ca3af" opacity="0">
+      # generating 1,000,000,000,000 lines
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.95;1" dur="2.2s" begin="1.36s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="374" fill="#e5e7eb" opacity="0">
+      def write_code(n):
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.95;1" dur="2.2s" begin="1.44s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="392" fill="#22D3EE" opacity="0">
+            emit(f"line_{i}: x = {i*i}")
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.55;0.95;1" dur="2.2s" begin="1.52s" repeatCount="indefinite"/>
     </text>
   </g>
 
-  <!-- scan line -->
-  <rect x="0" y="0" width="1200" height="2" fill="#22c55e" opacity="0.6">
-    <animate attributeName="y" values="0;300;0" dur="2.5s" repeatCount="indefinite"/>
+  <!-- typing cursor -->
+  <rect x="60" y="68" width="8" height="13" fill="#22D3EE">
+    <animate attributeName="x" values="60;60" dur="0.1s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="68;392;68" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.5s" repeatCount="indefinite"/>
   </rect>
+
+  <!-- status bar -->
+  <rect x="20" y="395" width="1160" height="25" rx="4" fill="#1f2937"/>
+  <text x="30" y="412" font-family="monospace" font-size="11" fill="#9ca3af">
+    Python 3.12  |  UTF-8  |  LF  |  1,000,000,000,000 lines written  |  0 errors
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+  </text>
+  <text x="1170" y="412" text-anchor="end" font-family="monospace" font-size="11" fill="#22c55e">● TYPING</text>
 </svg>
