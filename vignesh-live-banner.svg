@@ -1,91 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Vignesh V - animated worm emerging from a block of code">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Vignesh V - crazy animated worm emerging from a glowing code core">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1020"/>
-      <stop offset="100%" stop-color="#141a33"/>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a0b2e"/>
+      <stop offset="50%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
-    <linearGradient id="codeGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#161b22"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="wormGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="codeClip">
-      <rect x="60" y="60" width="420" height="180" rx="12"/>
+      <rect x="80" y="90" width="360" height="220" rx="14"/>
     </clipPath>
-    <path id="wormPath" d="M 470 150 Q 560 95 660 150 T 860 150 T 1080 150 T 1180 150"/>
+    <path id="wormPath" d="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
   </defs>
 
   <!-- background -->
-  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#bg)"/>
 
-  <!-- subtle grid -->
-  <g stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1">
-    <line x1="0" y1="50" x2="1200" y2="50"/>
-    <line x1="0" y1="100" x2="1200" y2="100"/>
-    <line x1="0" y1="150" x2="1200" y2="150"/>
-    <line x1="0" y1="200" x2="1200" y2="200"/>
-    <line x1="0" y1="250" x2="1200" y2="250"/>
+  <!-- animated code rain -->
+  <g font-family="monospace" font-size="12" fill="#22D3EE" opacity="0.25">
+    <text x="50" y="0">0101<tspan fill="#A78BFA">1010</tspan><animate attributeName="y" from="-40" to="440" dur="6s" repeatCount="indefinite"/></text>
+    <text x="120" y="-80">1010<tspan fill="#22c55e">0101</tspan><animate attributeName="y" from="-80" to="440" dur="7s" repeatCount="indefinite"/></text>
+    <text x="200" y="-120">1100<tspan fill="#22D3EE">0011</tspan><animate attributeName="y" from="-120" to="440" dur="5s" repeatCount="indefinite"/></text>
+    <text x="980" y="-60">0101<tspan fill="#A78BFA">1100</tspan><animate attributeName="y" from="-60" to="440" dur="6.5s" repeatCount="indefinite"/></text>
+    <text x="1060" y="-100">1001<tspan fill="#22c55e">0110</tspan><animate attributeName="y" from="-100" to="440" dur="5.5s" repeatCount="indefinite"/></text>
+    <text x="1140" y="-140">0011<tspan fill="#22D3EE">1001</tspan><animate attributeName="y" from="-140" to="440" dur="7.5s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- pulsing rings (core) -->
+  <g transform="translate(260,200)" filter="url(#glowBig)">
+    <circle r="40" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.5">
+      <animate attributeName="r" values="30;70;30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="40" fill="none" stroke="#A78BFA" stroke-width="2" opacity="0.5">
+      <animate attributeName="r" values="30;70;30" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
   <!-- code window -->
-  <rect x="60" y="60" width="420" height="180" rx="12" fill="url(#codeGrad)" stroke="#22D3EE" stroke-width="2"/>
-  <!-- title bar -->
-  <rect x="60" y="60" width="420" height="28" rx="12" fill="#1f2937"/>
-  <rect x="60" y="78" width="420" height="10" fill="#1f2937"/>
-  <circle cx="82" cy="74" r="5" fill="#ef4444"/>
-  <circle cx="100" cy="74" r="5" fill="#f59e0b"/>
-  <circle cx="118" cy="74" r="5" fill="#22c55e"/>
-  <text x="140" y="79" font-family="monospace" font-size="11" fill="#9ca3af">worm.js</text>
+  <rect x="80" y="90" width="360" height="220" rx="14" fill="#0d1117" stroke="#22D3EE" stroke-width="2.5"/>
+  <rect x="80" y="90" width="360" height="30" rx="14" fill="#1f2937"/>
+  <rect x="80" y="110" width="360" height="10" fill="#1f2937"/>
+  <circle cx="104" cy="105" r="6" fill="#ef4444"/>
+  <circle cx="124" cy="105" r="6" fill="#f59e0b"/>
+  <circle cx="144" cy="105" r="6" fill="#22c55e"/>
+  <text x="165" y="110" font-family="monospace" font-size="12" fill="#9ca3af">worm.js</text>
 
-  <!-- code lines -->
   <g font-family="monospace" font-size="13" clip-path="url(#codeClip)">
-    <text x="80" y="108" fill="#A78BFA">function</text>
-    <text x="150" y="108" fill="#e5e7eb"> worm() {</text>
-    <text x="80" y="130" fill="#9ca3af">  while (alive) {</text>
-    <text x="80" y="152" fill="#22D3EE">    crawl();</text>
-    <text x="80" y="174" fill="#9ca3af">  }</text>
-    <text x="80" y="196" fill="#A78BFA">}</text>
-    <!-- animated cursor -->
-    <rect x="95" y="206" width="8" height="14" fill="#22D3EE">
-      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    <text x="100" y="138" fill="#A78BFA">function</text>
+    <text x="172" y="138" fill="#e5e7eb"> worm() {</text>
+    <text x="100" y="162" fill="#9ca3af">  while (alive) {</text>
+    <text x="100" y="186" fill="#22D3EE">    crawl();</text>
+    <text x="100" y="210" fill="#9ca3af">    spawn();</text>
+    <text x="100" y="234" fill="#9ca3af">  }</text>
+    <text x="100" y="258" fill="#A78BFA">}</text>
+    <rect x="115" y="268" width="9" height="15" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <!-- worm emerging from code block -->
+  <!-- exit hole -->
+  <ellipse cx="430" cy="200" rx="18" ry="12" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.7" filter="url(#glow)">
+    <animate attributeName="rx" values="16;22;16" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1.6s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- worm (segmented, trailing) -->
   <g filter="url(#glow)">
-    <!-- body segments (trailing) -->
+    <circle r="5" fill="#15803d">
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="0.4s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
+    </circle>
     <circle r="6" fill="#16a34a">
-      <animateMotion dur="4.5s" repeatCount="indefinite" begin="0.45s" path="M 470 150 Q 560 95 660 150 T 860 150 T 1080 150 T 1180 150"/>
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="0.28s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
     </circle>
     <circle r="7" fill="#22c55e">
-      <animateMotion dur="4.5s" repeatCount="indefinite" begin="0.3s" path="M 470 150 Q 560 95 660 150 T 860 150 T 1080 150 T 1180 150"/>
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="0.16s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
     </circle>
     <circle r="8" fill="#4ade80">
-      <animateMotion dur="4.5s" repeatCount="indefinite" begin="0.15s" path="M 470 150 Q 560 95 660 150 T 860 150 T 1080 150 T 1180 150"/>
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="0.04s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
     </circle>
     <!-- head -->
     <g>
-      <circle r="11" fill="#22D3EE">
-        <animateMotion dur="4.5s" repeatCount="indefinite" begin="0s" path="M 470 150 Q 560 95 660 150 T 860 150 T 1080 150 T 1180 150"/>
+      <circle r="13" fill="#22D3EE">
+        <animateMotion dur="3.6s" repeatCount="indefinite" begin="0s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
       </circle>
-      <!-- eyes -->
-      <circle r="2.5" fill="#0B1020">
-        <animateMotion dur="4.5s" repeatCount="indefinite" begin="0s" path="M 470 150 Q 560 95 660 150 T 860 150 T 1080 150 T 1180 150"/>
-        <animate attributeName="cx" values="3;3" dur="4.5s" repeatCount="indefinite"/>
+      <circle r="3" fill="#0B1020">
+        <animateMotion dur="3.6s" repeatCount="indefinite" begin="0s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
       </circle>
     </g>
   </g>
 
-  <!-- exit hole highlight -->
-  <ellipse cx="470" cy="150" rx="14" ry="10" fill="none" stroke="#22D3EE" stroke-width="1.5" opacity="0.6">
-    <animate attributeName="rx" values="14;18;14" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0.2;0.6" dur="2s" repeatCount="indefinite"/>
-  </ellipse>
+  <!-- sparks along path -->
+  <g fill="#A78BFA" opacity="0.8">
+    <circle r="2">
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="0.5s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
+      <animate attributeName="r" values="2;5;2" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#22D3EE">
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="1.2s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
+      <animate attributeName="r" values="2;5;2" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#22c55e">
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="2.0s" path="M 430 200 C 520 120, 620 280, 720 200 S 920 120, 1020 200 S 1120 280, 1190 200"/>
+      <animate attributeName="r" values="2;5;2" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
-  <!-- title text -->
-  <text x="60" y="275" font-family="system-ui, sans-serif" font-size="16" fill="#9ca3af" letter-spacing="2">VIGNESH V · CSE · BACKEND · CYBERSECURITY · AI</text>
-  <text x="1140" y="275" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="#22D3EE">worm.crawl()</text>
+  <!-- title -->
+  <text x="600" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="url(#neon)" filter="url(#glow)">VIGNESH V</text>
+  <text x="600" y="370" text-anchor="middle" font-family="monospace" font-size="13" fill="#9ca3af" letter-spacing="3">CSE · BACKEND · CYBERSECURITY · AI · worm.crawl()</text>
 </svg>
