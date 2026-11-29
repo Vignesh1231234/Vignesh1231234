@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Matrix code rain - crazy animation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000800"/>
+      <stop offset="100%" stop-color="#001a00"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+
+  <!-- many falling code columns -->
+  <g font-family="monospace" font-size="14" fill="#22c55e" filter="url(#glow)">
+    <text x="40" y="0">0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1<animate attributeName="y" from="-260" to="260" dur="3.2s" repeatCount="indefinite"/></text>
+    <text x="80" y="-100">1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0<animate attributeName="y" from="-360" to="260" dur="4.1s" repeatCount="indefinite"/></text>
+    <text x="120" y="-180">0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1<animate attributeName="y" from="-440" to="260" dur="2.9s" repeatCount="indefinite"/></text>
+    <text x="160" y="-40">1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1<animate attributeName="y" from="-300" to="260" dur="3.7s" repeatCount="indefinite"/></text>
+    <text x="200" y="-220">0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0<animate attributeName="y" from="-480" to="260" dur="2.5s" repeatCount="indefinite"/></text>
+    <text x="240" y="-60">1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0<animate attributeName="y" from="-320" to="260" dur="4.4s" repeatCount="indefinite"/></text>
+    <text x="280" y="-140">0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1<animate attributeName="y" from="-400" to="260" dur="3.0s" repeatCount="indefinite"/></text>
+    <text x="320" y="-200">1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0<animate attributeName="y" from="-460" to="260" dur="4.8s" repeatCount="indefinite"/></text>
+    <text x="360" y="-90">0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1<animate attributeName="y" from="-350" to="260" dur="2.7s" repeatCount="indefinite"/></text>
+    <text x="400" y="-160">1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1<animate attributeName="y" from="-420" to="260" dur="3.9s" repeatCount="indefinite"/></text>
+    <text x="440" y="-30">0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0<animate attributeName="y" from="-290" to="260" dur="4.2s" repeatCount="indefinite"/></text>
+    <text x="480" y="-240">1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0<animate attributeName="y" from="-500" to="260" dur="2.6s" repeatCount="indefinite"/></text>
+    <text x="520" y="-70">0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1<animate attributeName="y" from="-330" to="260" dur="3.5s" repeatCount="indefinite"/></text>
+    <text x="560" y="-130">1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0<animate attributeName="y" from="-390" to="260" dur="4.0s" repeatCount="indefinite"/></text>
+    <text x="600" y="-210">0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1<animate attributeName="y" from="-470" to="260" dur="2.8s" repeatCount="indefinite"/></text>
+    <text x="640" y="-50">1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1<animate attributeName="y" from="-310" to="260" dur="3.6s" repeatCount="indefinite"/></text>
+    <text x="680" y="-170">0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0<animate attributeName="y" from="-430" to="260" dur="4.3s" repeatCount="indefinite"/></text>
+    <text x="720" y="-80">1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0<animate attributeName="y" from="-340" to="260" dur="2.9s" repeatCount="indefinite"/></text>
+    <text x="760" y="-230">0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1<animate attributeName="y" from="-490" to="260" dur="3.8s" repeatCount="indefinite"/></text>
+    <text x="800" y="-110">1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0<animate attributeName="y" from="-370" to="260" dur="4.5s" repeatCount="indefinite"/></text>
+    <text x="840" y="-190">0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1<animate attributeName="y" from="-450" to="260" dur="2.4s" repeatCount="indefinite"/></text>
+    <text x="880" y="-60">1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1<animate attributeName="y" from="-320" to="260" dur="3.3s" repeatCount="indefinite"/></text>
+    <text x="920" y="-150">0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0<animate attributeName="y" from="-410" to="260" dur="4.1s" repeatCount="indefinite"/></text>
+    <text x="960" y="-220">1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0<animate attributeName="y" from="-480" to="260" dur="2.6s" repeatCount="indefinite"/></text>
+    <text x="1000" y="-90">0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1<animate attributeName="y" from="-350" to="260" dur="3.7s" repeatCount="indefinite"/></text>
+    <text x="1040" y="-170">1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0<animate attributeName="y" from="-430" to="260" dur="4.4s" repeatCount="indefinite"/></text>
+    <text x="1080" y="-120">0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1<animate attributeName="y" from="-380" to="260" dur="2.9s" repeatCount="indefinite"/></text>
+    <text x="1120" y="-200">1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1<animate attributeName="y" from="-460" to="260" dur="3.6s" repeatCount="indefinite"/></text>
+    <text x="1160" y="-40">0 0 1 1 0 0 1 1 0 0 1 1 0 0 1 1 0 0<animate attributeName="y" from="-300" to="260" dur="4.2s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- glowing title -->
+  <text x="600" y="130" text-anchor="middle" font-family="monospace" font-size="46" font-weight="900" fill="#22c55e" filter="url(#glow)" letter-spacing="6">
+    VIGNESH V
+    <animate attributeName="opacity" values="1;0.6;1" dur="1.2s" repeatCount="indefinite"/>
+  </text>
+  <text x="600" y="170" text-anchor="middle" font-family="monospace" font-size="14" fill="#A78BFA" letter-spacing="8">CSE · BACKEND · CYBERSECURITY · AI</text>
+  <text x="600" y="210" text-anchor="middle" font-family="monospace" font-size="12" fill="#22D3EE" letter-spacing="2">{'{'} worm.crawl(); matrix.rain(); {'}'}</text>
+</svg>
