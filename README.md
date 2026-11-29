@@ -10,7 +10,7 @@
 
 **Computer Science & Engineering · Backend Development · Cybersecurity**
 
-I’m a CSE student in Bengaluru. I’m interested in how software works behind the interface, how to secure it, and where machine learning can help solve practical problems.
+Computer Science & Engineering student specializing in backend development, cybersecurity, and applied AI. I build scalable, secure systems and browser-based tools, with a focus on reliable software design and practical machine learning.
 
 [**Launch Certificate Studio**](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/) · [Explore my repositories](https://github.com/Vignesh1231234?tab=repositories)
 
