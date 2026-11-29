@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="3D rotating cube - crazy animation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#1a0b2e"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="260" fill="url(#bg)"/>
+
+  <g transform="translate(200,130)" filter="url(#glow)">
+    <!-- rotating cube via 3 faces with animated opacity/position -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+      <!-- face 1 -->
+      <polygon points="-40,-40 40,-40 40,40 -40,40" fill="#22D3EE" fill-opacity="0.25" stroke="#22D3EE" stroke-width="2">
+        <animate attributeName="fill-opacity" values="0.25;0.5;0.25" dur="2s" repeatCount="indefinite"/>
+      </polygon>
+      <!-- face 2 (rotated) -->
+      <polygon points="-40,-40 0,-60 0,20 -40,40" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-width="2"/>
+      <!-- face 3 -->
+      <polygon points="40,-40 0,-60 0,20 40,40" fill="#22c55e" fill-opacity="0.2" stroke="#22c55e" stroke-width="2"/>
+    </g>
+    <!-- orbiting particles -->
+    <circle r="3" fill="#f59e0b">
+      <animateMotion dur="3s" repeatCount="indefinite" path="M 0 -60 A 60 60 0 1 1 0 60 A 60 60 0 1 1 0 -60"/>
+    </circle>
+    <circle r="3" fill="#ec4899">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="1s" path="M 0 -60 A 60 60 0 1 1 0 60 A 60 60 0 1 1 0 -60"/>
+    </circle>
+    <circle r="3" fill="#22D3EE">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="2s" path="M 0 -60 A 60 60 0 1 1 0 60 A 60 60 0 1 1 0 -60"/>
+    </circle>
+  </g>
+
+  <text x="200" y="245" text-anchor="middle" font-family="monospace" font-size="12" fill="#9ca3af" letter-spacing="3">
+    3D CUBE · ROTATE · ORBIT
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+  </text>
+</svg>
