@@ -115,7 +115,7 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 <div align="center">
 
-![Trillion lines of code - being written at once](./trillion-code.svg)
+![Bleach - Getsuga Tensho coding animation](./bleach-code.svg)
 
 **Vignesh V · Bengaluru, India**
 
