@@ -2,6 +2,8 @@
 
 ![Matrix code rain - crazy animation](./matrix-rain.svg)
 
+![Neon glitch - crazy animation](./neon-glitch.svg)
+
 ![Vignesh V - worm emerging from a block of code](./vignesh-live-banner.svg)
 
 # Vignesh V
