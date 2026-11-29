@@ -18,6 +18,8 @@ Computer Science & Engineering student specializing in backend development, cybe
 
 [**Launch Certificate Studio**](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/) · [Explore my repositories](https://github.com/Vignesh1231234?tab=repositories)
 
+<img src="./assets/profile/circuit-rush.svg" alt="Animated neon pulses race along three circuit tracks" width="100%">
+
 ![Chrome satellites orbit a faceted neon core](./chrome-orbits.svg)
 
 </div>

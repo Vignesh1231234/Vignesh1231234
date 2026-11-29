@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 114" width="1000" height="114" role="img" aria-label="Neon signals racing through three circuit tracks">
+  <defs>
+    <linearGradient id="track"><stop stop-color="#4cfaff"/><stop offset=".55" stop-color="#8e78ff"/><stop offset="1" stop-color="#fa6bc5"/></linearGradient>
+    <radialGradient id="night"><stop stop-color="#272248"/><stop offset="1" stop-color="#080b19"/></radialGradient>
+  </defs>
+  <style>
+    .signal { animation: race 4s linear infinite; }
+    .reverse { animation-direction: reverse; animation-duration: 5s; }
+    .slow { animation-duration: 6s; animation-delay: -2s; }
+    .core { animation: breathe 2s ease-in-out infinite alternate; }
+    @keyframes race { to { stroke-dashoffset: -100; } }
+    @keyframes breathe { from { opacity: .3; } to { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="998" height="112" rx="16" fill="url(#night)" stroke="#514785"/>
+  <g fill="none" stroke="url(#track)" stroke-width="1.5" opacity=".4">
+    <path d="M25 24H278L332 57H667L722 90H975"/>
+    <path d="M25 57H975"/>
+    <path d="M25 90H278L332 57H667L722 24H975"/>
+  </g>
+  <g fill="none" stroke="url(#track)" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 95">
+    <path class="signal" pathLength="100" d="M25 24H278L332 57H667L722 90H975"/>
+    <path class="signal reverse" pathLength="100" d="M25 57H975"/>
+    <path class="signal slow" pathLength="100" d="M25 90H278L332 57H667L722 24H975"/>
+  </g>
+  <path d="M500 25L532 57L500 89L468 57Z" fill="#10152b" stroke="url(#track)"/>
+  <path class="core" d="M500 39L518 57L500 75L482 57Z" fill="url(#track)"/>
+  <g fill="#cdf9ff"><circle cx="25" cy="24" r="3"/><circle cx="25" cy="90" r="3"/><circle cx="975" cy="24" r="3"/><circle cx="975" cy="90" r="3"/></g>
+</svg>
