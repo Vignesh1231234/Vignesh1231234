@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Space 3D animation - rotating planet and starfield">
+  <defs>
+    <radialGradient id="space" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0a0f2c"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="35%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="60%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="900" height="260" fill="url(#space)"/>
+
+  <!-- starfield (twinkling) -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="30" r="1.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="70" r="0.8"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="20" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="310" cy="50" r="1"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="400" cy="35" r="1.3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="25" r="0.9"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="60" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="40" r="1.1"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="30" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="70" r="0.8"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="90" cy="120" r="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="200" r="1.2"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="230" r="0.9"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="210" r="1.3"><animate attributeName="opacity" values="0.5;1;0.5" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="470" cy="240" r="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="220" r="1.4"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="235" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="205" r="1.2"><animate attributeName="opacity" values="0.5;1;0.5" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="225" r="1.1"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.3s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- 3D perspective grid (floor) -->
+  <g stroke="#4f46e5" stroke-opacity="0.35" stroke-width="1" fill="none">
+    <line x1="450" y1="260" x2="0" y2="260"/>
+    <line x1="450" y1="260" x2="150" y2="180"/>
+    <line x1="450" y1="260" x2="300" y2="180"/>
+    <line x1="450" y1="260" x2="450" y2="180"/>
+    <line x1="450" y1="260" x2="600" y2="180"/>
+    <line x1="450" y1="260" x2="750" y2="180"/>
+    <line x1="450" y1="260" x2="900" y2="260"/>
+    <line x1="0" y1="230" x2="900" y2="230"/>
+    <line x1="0" y1="200" x2="900" y2="200"/>
+    <line x1="0" y1="180" x2="900" y2="180"/>
+  </g>
+
+  <!-- planet (rotating via gradient shift illusion) -->
+  <g transform="translate(280,130)">
+    <circle r="55" fill="url(#planet)" filter="url(#glow)"/>
+    <!-- rotating bands -->
+    <ellipse rx="55" ry="14" fill="none" stroke="#22D3EE" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="rx" values="55;40;55" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="40" ry="10" fill="none" stroke="#A78BFA" stroke-width="1.2" opacity="0.4">
+      <animate attributeName="rx" values="40;55;40" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- highlight -->
+    <circle cx="-18" cy="-18" r="12" fill="#ffffff" opacity="0.15"/>
+  </g>
+
+  <!-- orbiting moon -->
+  <g>
+    <circle r="8" fill="url(#moon)" filter="url(#glow)">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M 280 130 m -90 0 a 90 30 0 1 1 180 0 a 90 30 0 1 1 -180 0"/>
+    </circle>
+  </g>
+
+  <!-- rocket / comet -->
+  <g>
+    <circle r="3" fill="#f59e0b" filter="url(#glow)">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M -20 40 Q 200 10, 450 80 T 920 60"/>
+    </circle>
+    <circle r="2" fill="#ffffff" opacity="0.7">
+      <animateMotion dur="5s" repeatCount="indefinite" begin="0.2s" path="M -20 40 Q 200 10, 450 80 T 920 60"/>
+    </circle>
+  </g>
+
+  <!-- floating asteroids -->
+  <g fill="#6b7280" opacity="0.6">
+    <circle cx="600" cy="90" r="6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 10,5; 0,0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="720" cy="70" r="4">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -8,6; 0,0" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="110" r="5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 6,-4; 0,0" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- nebula glow -->
+  <ellipse cx="700" cy="130" rx="120" ry="60" fill="#A78BFA" opacity="0.08" filter="url(#glowBig)">
+    <animate attributeName="opacity" values="0.08;0.16;0.08" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- title -->
+  <text x="450" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#22D3EE" filter="url(#glow)" letter-spacing="4">SPACE · 3D · MOTION</text>
+</svg>
