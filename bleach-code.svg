@@ -1,110 +1,181 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Bleach - Getsuga Tensho coding animation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Bleach - crazy Getsuga Tensho Bankai animation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0a0a14"/>
-      <stop offset="100%" stop-color="#050814"/>
+      <stop offset="0%" stop-color="#000008"/>
+      <stop offset="40%" stop-color="#0a0a1e"/>
+      <stop offset="100%" stop-color="#02040a"/>
     </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="slash" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#22D3EE" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slash2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feGaussianBlur stdDeviation="10" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#bg)"/>
 
-  <!-- code rain background -->
-  <g font-family="monospace" font-size="11" fill="#22D3EE" opacity="0.18">
-    <text x="40" y="0">0101 1010 0110 1001 0101<animate attributeName="y" from="-300" to="300" dur="3.5s" repeatCount="indefinite"/></text>
-    <text x="120" y="-120">1010 0101 1100 0011 1010<animate attributeName="y" from="-420" to="300" dur="4.2s" repeatCount="indefinite"/></text>
-    <text x="980" y="-80">0110 1001 0101 1010 0110<animate attributeName="y" from="-380" to="300" dur="3.8s" repeatCount="indefinite"/></text>
-    <text x="1060" y="-160">1001 0110 1010 0101 1001<animate attributeName="y" from="-460" to="300" dur="4.5s" repeatCount="indefinite"/></text>
-    <text x="1140" y="-40">0101 1010 0110 1001 0101<animate attributeName="y" from="-340" to="300" dur="3.2s" repeatCount="indefinite"/></text>
+  <!-- background code rain -->
+  <g font-family="monospace" font-size="10" fill="#22D3EE" opacity="0.12">
+    <text x="30" y="0">0101 1010 0110 1001 0101 0110<animate attributeName="y" from="-400" to="400" dur="4s" repeatCount="indefinite"/></text>
+    <text x="100" y="-200">1010 0101 1100 0011 1010 0101<animate attributeName="y" from="-600" to="400" dur="5s" repeatCount="indefinite"/></text>
+    <text x="900" y="-100">0110 1001 0101 1010 0110 1001<animate attributeName="y" from="-500" to="400" dur="3.5s" repeatCount="indefinite"/></text>
+    <text x="1000" y="-300">1001 0110 1010 0101 1001 0110<animate attributeName="y" from="-700" to="400" dur="4.5s" repeatCount="indefinite"/></text>
+    <text x="1080" y="-150">0101 1010 0110 1001 0101 0110<animate attributeName="y" from="-550" to="400" dur="3.8s" repeatCount="indefinite"/></text>
   </g>
 
-  <!-- Getsuga Tensho slash (animated wave) -->
+  <!-- energy aura (pulsing) -->
+  <circle cx="600" cy="200" r="120" fill="url(#aura)">
+    <animate attributeName="r" values="80;160;80" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.15;0.5" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Hollow mask (detailed) -->
+  <g transform="translate(180,200)" filter="url(#glowBig)">
+    <ellipse cx="0" cy="0" rx="55" ry="65" fill="#f5f5f5" stroke="#000" stroke-width="3"/>
+    <!-- red markings -->
+    <path d="M -30 -20 Q -15 -10 0 -5" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 0 -5 Q 15 -10 30 -20" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -25 10 Q 0 20 25 10" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+    <!-- eyes -->
+    <path d="M -28 -8 Q -18 -2 -8 -8" fill="none" stroke="#000" stroke-width="3"/>
+    <path d="M 8 -8 Q 18 -2 28 -8" fill="none" stroke="#000" stroke-width="3"/>
+    <!-- nose -->
+    <path d="M 0 -2 L 0 8" stroke="#000" stroke-width="2"/>
+    <!-- mouth -->
+    <path d="M -12 18 Q 0 25 12 18" fill="none" stroke="#000" stroke-width="2"/>
+    <!-- cracks -->
+    <path d="M -40 -30 L -20 -10 L -10 5" fill="none" stroke="#ef4444" stroke-width="2"/>
+    <path d="M 35 -40 L 20 -15 L 12 0" fill="none" stroke="#ef4444" stroke-width="2"/>
+    <path d="M -8 30 L 5 45" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+    <animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Zangetsu sword (massive) -->
+  <g transform="translate(420,200)" filter="url(#glow)">
+    <!-- blade (large) -->
+    <rect x="-8" y="-160" width="16" height="260" rx="4" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
+    <!-- bandage wrap -->
+    <rect x="-12" y="60" width="24" height="60" rx="3" fill="#f3f4f6"/>
+    <line x1="-12" y1="68" x2="12" y2="68" stroke="#9ca3af" stroke-width="1.5"/>
+    <line x1="-12" y1="78" x2="12" y2="78" stroke="#9ca3af" stroke-width="1.5"/>
+    <line x1="-12" y1="88" x2="12" y2="88" stroke="#9ca3af" stroke-width="1.5"/>
+    <line x1="-12" y1="98" x2="12" y2="98" stroke="#9ca3af" stroke-width="1.5"/>
+    <line x1="-12" y1="108" x2="12" y2="108" stroke="#9ca3af" stroke-width="1.5"/>
+    <!-- guard -->
+    <rect x="-30" y="50" width="60" height="8" rx="2" fill="#7c3aed" stroke="#A78BFA" stroke-width="2"/>
+    <!-- pommel -->
+    <circle cx="0" cy="105" r="6" fill="#A78BFA" stroke="#7c3aed" stroke-width="2"/>
+    <!-- swing animation -->
+    <animateTransform attributeName="transform" type="rotate" values="-25 0 200; 25 0 200; -25 0 200" dur="2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Getsuga Tensho slashes (multiple, animated) -->
   <g filter="url(#glowBig)">
-    <path d="M 200 150 Q 400 60 600 150 T 1000 150" fill="none" stroke="url(#slash)" stroke-width="6" stroke-linecap="round" opacity="0.9">
-      <animate attributeName="d" values="M 200 150 Q 400 60 600 150 T 1000 150; M 200 150 Q 400 240 600 150 T 1000 150; M 200 150 Q 400 60 600 150 T 1000 150" dur="2.5s" repeatCount="indefinite"/>
-      <animate attributeName="stroke-width" values="6;12;6" dur="2.5s" repeatCount="indefinite"/>
+    <path d="M 280 200 Q 450 80 620 200 T 960 200" fill="none" stroke="url(#slash)" stroke-width="10" stroke-linecap="round" opacity="0.95">
+      <animate attributeName="d" values="M 280 200 Q 450 80 620 200 T 960 200; M 280 200 Q 450 320 620 200 T 960 200; M 280 200 Q 450 80 620 200 T 960 200" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-width" values="10;18;10" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.95;0.4;0.95" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 320 180 Q 480 60 640 180 T 920 180" fill="none" stroke="url(#slash2)" stroke-width="6" stroke-linecap="round" opacity="0.7">
+      <animate attributeName="d" values="M 320 180 Q 480 60 640 180 T 920 180; M 320 180 Q 480 300 640 180 T 920 180; M 320 180 Q 480 60 640 180 T 920 180" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.2;0.7" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 360 220 Q 520 100 680 220 T 900 220" fill="none" stroke="url(#slash)" stroke-width="4" stroke-linecap="round" opacity="0.5">
+      <animate attributeName="d" values="M 360 220 Q 520 100 680 220 T 900 220; M 360 220 Q 520 340 680 220 T 900 220; M 360 220 Q 520 100 680 220 T 900 220" dur="2s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="2s" begin="1s" repeatCount="indefinite"/>
     </path>
   </g>
 
-  <!-- Zangetsu sword -->
-  <g transform="translate(320,150)" filter="url(#glow)">
-    <!-- blade -->
-    <rect x="-6" y="-110" width="12" height="180" rx="3" fill="#d1d5db" stroke="#9ca3af" stroke-width="1"/>
-    <!-- bandage wrap -->
-    <rect x="-8" y="30" width="16" height="40" rx="2" fill="#f3f4f6"/>
-    <line x1="-8" y1="35" x2="8" y2="35" stroke="#9ca3af" stroke-width="1"/>
-    <line x1="-8" y1="45" x2="8" y2="45" stroke="#9ca3af" stroke-width="1"/>
-    <line x1="-8" y1="55" x2="8" y2="55" stroke="#9ca3af" stroke-width="1"/>
-    <line x1="-8" y1="65" x2="8" y2="65" stroke="#9ca3af" stroke-width="1"/>
-    <!-- swing animation -->
-    <animateTransform attributeName="transform" type="rotate" values="-15 0 150; 15 0 150; -15 0 150" dur="2.5s" repeatCount="indefinite"/>
+  <!-- Bankai aura burst -->
+  <g filter="url(#glowBig)">
+    <circle cx="600" cy="200" r="60" fill="none" stroke="#22D3EE" stroke-width="3" opacity="0.6">
+      <animate attributeName="r" values="40;140;40" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="200" r="60" fill="none" stroke="#A78BFA" stroke-width="2" opacity="0.5">
+      <animate attributeName="r" values="40;140;40" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="200" r="60" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.4">
+      <animate attributeName="r" values="40;140;40" dur="2.5s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="2.5s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <!-- Hollow mask (left) -->
-  <g transform="translate(120,150)" opacity="0.85">
-    <ellipse cx="0" cy="0" rx="32" ry="38" fill="#f3f4f6" stroke="#000" stroke-width="2"/>
-    <path d="M -22 -10 Q -12 -5 -2 0" fill="none" stroke="#000" stroke-width="2"/>
-    <path d="M 2 -5 Q 12 -10 22 -15" fill="none" stroke="#000" stroke-width="2"/>
-    <path d="M -10 12 Q 0 18 10 12" fill="none" stroke="#000" stroke-width="2"/>
-    <!-- mask cracks -->
-    <line x1="-15" y1="-20" x2="-5" y2="-5" stroke="#ef4444" stroke-width="1.5"/>
-    <line x1="10" y1="-25" x2="18" y2="-8" stroke="#ef4444" stroke-width="1.5"/>
-    <animate attributeName="opacity" values="0.85;0.4;0.85" dur="2s" repeatCount="indefinite"/>
-  </g>
-
-  <!-- code particles from slash -->
-  <g font-family="monospace" font-size="10" fill="#22D3EE" filter="url(#glow)">
-    <text x="500" y="120">
+  <!-- code particles -->
+  <g font-family="monospace" font-size="11" fill="#22D3EE" filter="url(#glow)">
+    <text x="480" y="120">
       {'{'} bankai: true {'}'}
-      <animate attributeName="x" values="500;700;500" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="480;720;480" dur="2.5s" repeatCount="indefinite"/>
       <animate attributeName="y" values="120;90;120" dur="2.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1" dur="2.5s" repeatCount="indefinite"/>
     </text>
-    <text x="600" y="180" fill="#A78BFA">
+    <text x="560" y="180" fill="#A78BFA">
       getsuga.tensho()
-      <animate attributeName="x" values="600;800;600" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="560;800;560" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
       <animate attributeName="y" values="180;150;180" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
     </text>
-    <text x="700" y="140" fill="#22c55e">
+    <text x="640" y="140" fill="#22c55e">
       hollow.mask()
-      <animate attributeName="x" values="700;900;700" dur="2.5s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="640;880;640" dur="2.5s" begin="1.2s" repeatCount="indefinite"/>
       <animate attributeName="y" values="140;110;140" dur="2.5s" begin="1.2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1" dur="2.5s" begin="1.2s" repeatCount="indefinite"/>
     </text>
+    <text x="720" y="200" fill="#f59e0b">
+      zangetsu.slash()
+      <animate attributeName="x" values="720;960;720" dur="2.5s" begin="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="200;170;200" dur="2.5s" begin="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="2.5s" begin="1.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- sparks (many) -->
+  <g fill="#22D3EE" opacity="0.9">
+    <circle r="3">
+      <animateMotion dur="1.5s" repeatCount="indefinite" path="M 300 200 Q 450 100 600 200 T 900 200"/>
+      <animate attributeName="r" values="2;6;2" dur="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" fill="#A78BFA">
+      <animateMotion dur="1.5s" repeatCount="indefinite" begin="0.3s" path="M 300 200 Q 450 100 600 200 T 900 200"/>
+      <animate attributeName="r" values="2;6;2" dur="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" fill="#22c55e">
+      <animateMotion dur="1.5s" repeatCount="indefinite" begin="0.6s" path="M 300 200 Q 450 100 600 200 T 900 200"/>
+      <animate attributeName="r" values="2;6;2" dur="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" fill="#f59e0b">
+      <animateMotion dur="1.5s" repeatCount="indefinite" begin="0.9s" path="M 300 200 Q 450 100 600 200 T 900 200"/>
+      <animate attributeName="r" values="2;6;2" dur="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" fill="#ec4899">
+      <animateMotion dur="1.5s" repeatCount="indefinite" begin="1.2s" path="M 300 200 Q 450 100 600 200 T 900 200"/>
+      <animate attributeName="r" values="2;6;2" dur="0.4s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
   <!-- title -->
-  <text x="600" y="45" text-anchor="middle" font-family="monospace" font-size="28" font-weight="900" fill="#22D3EE" filter="url(#glow)" letter-spacing="6">
-    BLEACH · CODE
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+  <text x="600" y="50" text-anchor="middle" font-family="monospace" font-size="32" font-weight="900" fill="#22D3EE" filter="url(#glowBig)" letter-spacing="6">
+    BLEACH · BANKAI
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="1.2s" repeatCount="indefinite"/>
   </text>
-  <text x="600" y="70" text-anchor="middle" font-family="monospace" font-size="12" fill="#A78BFA" letter-spacing="4">BANKAI · GETSUGA TENSHO · HOLLOW MASK</text>
-
-  <!-- sparks -->
-  <g fill="#22D3EE" opacity="0.8">
-    <circle r="2">
-      <animateMotion dur="2s" repeatCount="indefinite" path="M 430 150 Q 600 80 770 150"/>
-      <animate attributeName="r" values="2;5;2" dur="0.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="2" fill="#A78BFA">
-      <animateMotion dur="2s" repeatCount="indefinite" begin="0.7s" path="M 430 150 Q 600 80 770 150"/>
-      <animate attributeName="r" values="2;5;2" dur="0.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="2" fill="#22c55e">
-      <animateMotion dur="2s" repeatCount="indefinite" begin="1.4s" path="M 430 150 Q 600 80 770 150"/>
-      <animate attributeName="r" values="2;5;2" dur="0.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
+  <text x="600" y="78" text-anchor="middle" font-family="monospace" font-size="13" fill="#A78BFA" letter-spacing="4">GETSUGA TENSHO · HOLLOW MASK · ZANGETSU</text>
 </svg>
