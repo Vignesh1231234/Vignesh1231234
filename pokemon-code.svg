@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Pokemon coding - Pikachu typing code">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a1b2e"/>
+      <stop offset="100%" stop-color="#0a0b14"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="260" fill="url(#bg)"/>
+
+  <!-- code rain background -->
+  <g font-family="monospace" font-size="11" fill="#facc15" opacity="0.15">
+    <text x="40" y="0">0101 1010 0110 1001 0101<animate attributeName="y" from="-260" to="260" dur="4s" repeatCount="indefinite"/></text>
+    <text x="120" y="-120">1010 0101 1100 0011 1010<animate attributeName="y" from="-380" to="260" dur="5s" repeatCount="indefinite"/></text>
+    <text x="780" y="-80">0110 1001 0101 1010 0110<animate attributeName="y" from="-340" to="260" dur="4.5s" repeatCount="indefinite"/></text>
+    <text x="850" y="-160">1001 0110 1010 0101 1001<animate attributeName="y" from="-420" to="260" dur="3.8s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- Pikachu-like coder (yellow creature) -->
+  <g transform="translate(200,150)" filter="url(#glow)">
+    <!-- ears -->
+    <polygon points="-25,-55 -15,-90 -5,-55" fill="#facc15" stroke="#000" stroke-width="1.5"/>
+    <polygon points="5,-55 15,-90 25,-55" fill="#facc15" stroke="#000" stroke-width="1.5"/>
+    <polygon points="-20,-60 -15,-80 -10,-60" fill="#000"/>
+    <polygon points="10,-60 15,-80 20,-60" fill="#000"/>
+    <!-- head/body -->
+    <ellipse cx="0" cy="-10" rx="38" ry="40" fill="#facc15" stroke="#000" stroke-width="2"/>
+    <!-- eyes -->
+    <circle cx="-12" cy="-22" r="5" fill="#000"/>
+    <circle cx="12" cy="-22" r="5" fill="#000"/>
+    <circle cx="-10" cy="-24" r="1.5" fill="#fff"/>
+    <circle cx="14" cy="-24" r="1.5" fill="#fff"/>
+    <!-- cheeks (red) -->
+    <circle cx="-26" cy="-8" r="6" fill="#ef4444" opacity="0.8"/>
+    <circle cx="26" cy="-8" r="6" fill="#ef4444" opacity="0.8"/>
+    <!-- mouth -->
+    <path d="M -6,2 Q 0,8 6,2" fill="none" stroke="#000" stroke-width="1.5"/>
+    <!-- arms typing -->
+    <line x1="-20" y1="20" x2="-45" y2="45" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+    <line x1="20" y1="20" x2="45" y2="45" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+    <!-- hands -->
+    <circle cx="-45" cy="45" r="5" fill="#facc15"/>
+    <circle cx="45" cy="45" r="5" fill="#facc15"/>
+    <animateTransform attributeName="transform" type="translate" values="200,150; 200,145; 200,150" dur="0.6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- laptop -->
+  <g transform="translate(320,175)">
+    <rect x="-70" y="-25" width="140" height="90" rx="6" fill="#1f2937" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="-62" y="-17" width="124" height="60" rx="3" fill="#0d1117"/>
+    <!-- code on screen -->
+    <text x="-55" y="-5" font-family="monospace" font-size="9" fill="#22c55e">function code() {</text>
+    <text x="-55" y="8" font-family="monospace" font-size="9" fill="#A78BFA">  return 'poke';</text>
+    <text x="-55" y="21" font-family="monospace" font-size="9" fill="#22c55e">}</text>
+    <rect x="-70" y="65" width="140" height="8" rx="2" fill="#374151"/>
+    <!-- typing cursor -->
+    <rect x="-55" y="28" width="6" height="10" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0;1" dur="0.7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- pokeball (right side) -->
+  <g transform="translate(680,130)">
+    <circle r="55" fill="#fff" stroke="#000" stroke-width="3"/>
+    <path d="M -55 0 A 55 55 0 0 1 55 0 Z" fill="#ef4444"/>
+    <rect x="-55" y="-3" width="110" height="6" fill="#000"/>
+    <circle r="14" fill="#fff" stroke="#000" stroke-width="3"/>
+    <circle r="7" fill="#f3f4f6" stroke="#000" stroke-width="2"/>
+    <!-- open animation: top half lifts -->
+    <path d="M -55 0 A 55 55 0 0 1 55 0 Z" fill="#ef4444" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- code particles emerging from pokeball -->
+  <g fill="#facc15" filter="url(#glow)">
+    <text x="680" y="130" font-family="monospace" font-size="12" opacity="0.9">
+      code
+      <animate attributeName="x" values="680;760;680" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="130;90;130" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="680" y="130" font-family="monospace" font-size="12" opacity="0.9" fill="#22D3EE">
+      {'{ }'}
+      <animate attributeName="x" values="680;600;680" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="130;170;130" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- title -->
+  <text x="450" y="245" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#facc15" filter="url(#glow)" letter-spacing="4">
+    GOTTA CODE 'EM ALL
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+  </text>
+</svg>
