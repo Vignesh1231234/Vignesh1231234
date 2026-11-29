@@ -67,6 +67,10 @@ Certificate Studio is a browser-based editor for updating recipient names on cer
 
 </div>
 
+
+![Pokemon coding - Pikachu typing, Pokeball spawning code](./pokemon-code.svg)
+![3D rotating cube - crazy animation](./cube-3d.svg)
+![Project burst - crazy animation](./project-burst.svg)
 ## ◈ Project lab
 
 ### Malware Detection Using AI
@@ -87,6 +91,9 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 </div>
 
+
+![Neural pulse - crazy animation](./neural-pulse.svg)
+![Galaxy spiral - crazy animation](./galaxy.svg)
 ## What I’m exploring
 
 | Area | Questions I’m interested in |
