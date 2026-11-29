@@ -1,6 +1,6 @@
 <div align="center">
 
-![Vignesh V in animated 3D chrome with sweeping light and neon sparks](./vignesh-live-banner.svg)
+![Vignesh V - a worm emerging from a block of code](./vignesh-live-banner.svg)
 
 # Vignesh V
 
