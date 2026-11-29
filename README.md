@@ -40,6 +40,13 @@ The boot messages, command execution, and neural core are decorative. The termin
 
 ## ⚡ Featured build · Certificate Studio
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/featured/certificate-studio-static.png">
+  <img src="./assets/featured/certificate-studio-loop.gif" alt="Animated Certificate Studio concept showing a sample certificate through selection, alignment, and preview.">
+</picture>
+
+[Still preview](./assets/featured/certificate-studio-static.png)
+
 Certificate Studio is a browser-based editor for updating recipient names on certificates or creating new ones from a template. Its main workflow is simple: upload a PDF or image, draw a box around the old name, and see the replacement as you type.
 
 - **Work from a file.** Open a PDF, PNG, JPEG, or WebP. For a multi-page PDF, choose the page you want to edit.
