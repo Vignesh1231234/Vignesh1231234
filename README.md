@@ -115,7 +115,7 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 <div align="center">
 
-![One Piece coding - pirate ship, code rain, treasure](./one-piece-code.svg)
+![Trillion lines of code - being written at once](./trillion-code.svg)
 
 **Vignesh V · Bengaluru, India**
 
