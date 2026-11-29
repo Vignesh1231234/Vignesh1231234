@@ -1,6 +1,8 @@
 <div align="center">
 
-![Vignesh V - a worm emerging from a block of code](./vignesh-live-banner.svg)
+![Matrix code rain - crazy animation](./matrix-rain.svg)
+
+![Vignesh V - worm emerging from a block of code](./vignesh-live-banner.svg)
 
 # Vignesh V
 
