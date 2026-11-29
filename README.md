@@ -79,9 +79,16 @@ Certificate Studio is a browser-based editor for updating recipient names on cer
 ![Project burst - crazy animation](./project-burst.svg)
 ## ◈ Project lab
 
+### Parallax Loom
+
+A local-first AI decision lab for comparing competing proposals. Evidence cards show what supports each proposal, and counterfactual forks let you explore how a decision changes when an assumption changes.
+
+[Explore Parallax Loom](https://github.com/Vignesh1231234/parallax-loom)
+
+
 ### Malware Detection Using AI
 
-This project explores how features from Windows executable headers can be used to classify files with machine learning. I compared Random Forest, Gradient Boosting, Logistic Regression, and SVM classifiers.
+I built a static malware classification pipeline using features from Windows executable headers. The repository compares Random Forest, Gradient Boosting, Logistic Regression, and SVM models and includes evaluation plots and a synthetic dataset generator.
 
 [Explore the malware detection project](https://github.com/Vignesh1231234/Malware-Detection-Using-AI)
 
