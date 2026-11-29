@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="Project burst - crazy animation">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1a0b2e"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="160" fill="url(#bg)"/>
+
+  <!-- central core -->
+  <g transform="translate(450,80)" filter="url(#glow)">
+    <circle r="14" fill="#22D3EE">
+      <animate attributeName="r" values="10;22;10" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="28" fill="none" stroke="#A78BFA" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" values="20;40;20" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="44" fill="none" stroke="#22c55e" stroke-width="1.5" opacity="0.4">
+      <animate attributeName="r" values="32;60;32" dur="1.6s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="1.6s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- orbiting particles -->
+  <g filter="url(#glow)">
+    <circle r="4" fill="#22D3EE">
+      <animateMotion dur="3s" repeatCount="indefinite" path="M 450 80 m -120 0 a 120 40 0 1 1 240 0 a 120 40 0 1 1 -240 0"/>
+    </circle>
+    <circle r="3" fill="#A78BFA">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="0.5s" path="M 450 80 m -120 0 a 120 40 0 1 1 240 0 a 120 40 0 1 1 -240 0"/>
+    </circle>
+    <circle r="4" fill="#22c55e">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="1.0s" path="M 450 80 m -120 0 a 120 40 0 1 1 240 0 a 120 40 0 1 1 -240 0"/>
+    </circle>
+    <circle r="3" fill="#f59e0b">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="1.5s" path="M 450 80 m -120 0 a 120 40 0 1 1 240 0 a 120 40 0 1 1 -240 0"/>
+    </circle>
+    <circle r="4" fill="#ef4444">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="2.0s" path="M 450 80 m -120 0 a 120 40 0 1 1 240 0 a 120 40 0 1 1 -240 0"/>
+    </circle>
+    <circle r="3" fill="#ec4899">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="2.5s" path="M 450 80 m -120 0 a 120 40 0 1 1 240 0 a 120 40 0 1 1 -240 0"/>
+    </circle>
+  </g>
+
+  <!-- sparks -->
+  <g fill="#ffffff" opacity="0.8">
+    <circle r="1.5">
+      <animateMotion dur="2s" repeatCount="indefinite" path="M 450 80 L 300 40"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.5">
+      <animateMotion dur="2s" repeatCount="indefinite" begin="0.4s" path="M 450 80 L 600 40"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.5">
+      <animateMotion dur="2s" repeatCount="indefinite" begin="0.8s" path="M 450 80 L 300 120"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.5">
+      <animateMotion dur="2s" repeatCount="indefinite" begin="1.2s" path="M 450 80 L 600 120"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- title -->
+  <text x="450" y="150" text-anchor="middle" font-family="monospace" font-size="13" fill="#9ca3af" letter-spacing="4">
+    PROJECT BURST · NEURAL CORE · MOTION
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+  </text>
+</svg>
