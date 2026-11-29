@@ -47,12 +47,7 @@ The boot messages, command execution, and neural core are decorative. The termin
 
 [Still preview](./assets/featured/certificate-studio-static.png)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/featured/better-together.png">
-  <img src="./assets/featured/better-together.gif" alt="A person and an AI robot work together on a laptop and celebrate with a fist bump.">
-</picture>
-
-[Better Together still preview](./assets/featured/better-together.png)
+![Space 3D animation - rotating planet, starfield, orbiting moon, and comet](./space-3d.svg)
 
 Certificate Studio is a browser-based editor for updating recipient names on certificates or creating new ones from a template. Its main workflow is simple: upload a PDF or image, draw a box around the old name, and see the replacement as you type.
 
