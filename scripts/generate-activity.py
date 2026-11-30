@@ -80,24 +80,54 @@ def render(days, stats):
           .muted { fill: #aebed5; font-size: 13px }
           .heading { font-size: 18px; font-weight: 650 }
           .number { font-size: 31px; font-weight: 700 }
-          .active { animation: reveal .5s ease-out both; animation-delay: var(--delay) }
+          .metric { animation: enter .65s ease-out both; animation-delay: var(--delay) }
+          .active { animation: reveal .6s ease-out both; animation-delay: var(--delay) }
+          .signal { animation: breathe 3s ease-in-out infinite }
+          .scan { animation: scan 9s ease-in-out infinite }
           .bar { transform-box: fill-box; transform-origin: center bottom;
                  animation: rise .85s cubic-bezier(.2,.75,.3,1) both;
                  animation-delay: var(--delay) }
-          @keyframes reveal { from { opacity: .25 } to { opacity: 1 } }
+          @keyframes enter { from { opacity: .25; transform: translateY(5px) } }
+          @keyframes reveal { from { opacity: .2 } to { opacity: 1 } }
           @keyframes rise { from { transform: scaleY(.04) } to { transform: scaleY(1) } }
-          @media (prefers-reduced-motion: reduce) { .active, .bar { animation: none } }
+          @keyframes breathe { 50% { opacity: .2 } }
+          @keyframes scan {
+            0%, 12% { opacity: 0; transform: translateX(0) }
+            18%, 60% { opacity: .8 }
+            68%, 100% { opacity: 0; transform: translateX(920px) }
+          }
+          @media (prefers-reduced-motion: reduce) {
+            .active, .bar, .metric, .signal, .scan { animation: none }
+          }
         </style>""",
-        '<rect x="1" y="1" width="848" height="448" rx="20" fill="#101827" stroke="#334766"/>',
+        """<defs>
+          <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+            <stop stop-color="#16243c"/><stop offset="1" stop-color="#0c1423"/>
+          </linearGradient>
+          <linearGradient id="bar-paint" x2="0" y2="1" gradientUnits="objectBoundingBox">
+            <stop stop-color="#84dbff"/><stop offset="1" stop-color="#386bd2"/>
+          </linearGradient>
+          <linearGradient id="beam">
+            <stop stop-color="#8ee0ff" stop-opacity="0"/>
+            <stop offset=".55" stop-color="#8ee0ff" stop-opacity=".26"/>
+            <stop offset="1" stop-color="#8ee0ff" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="calendar-window"><rect x="28" y="185" width="792" height="102"/></clipPath>
+        </defs>""",
+        '<rect x="1" y="1" width="848" height="448" rx="20" fill="url(#surface)" stroke="#334766"/>',
         '<text x="28" y="38" class="heading">Public GitHub activity</text>',
-        f'<text x="822" y="38" text-anchor="end" class="muted">Updated {stats["date"]} UTC</text>',
+        '<circle cx="478" cy="33" r="9" fill="#6ce4b7" opacity=".3" class="signal"/>',
+        '<circle cx="478" cy="33" r="3.5" fill="#6ce4b7"/>',
+        f'<text x="822" y="38" text-anchor="end" class="muted">Auto-refresh · every 30 min · {stats["date"]} UTC</text>',
     ]
     for index, (value, label) in enumerate(metrics):
         x = 28 + index * 161
         svg.extend((
-            f'<rect x="{x}" y="54" width="150" height="70" rx="10" fill="#182338"/>',
+            f'<g class="metric" style="--delay:{index * .09:.2f}s">',
+            f'<rect x="{x}" y="54" width="150" height="70" rx="10" fill="#1b2a43" stroke="#324561"/>',
             f'<text x="{x + 12}" y="87" class="number">{value:,}</text>',
             f'<text x="{x + 12}" y="109" class="muted">{label}</text>',
+            '</g>',
         ))
 
     svg.append('<text x="28" y="154" class="heading">Contribution calendar</text>')
@@ -118,7 +148,13 @@ def render(days, stats):
             f'fill="{palette[level]}" {animation}><title>{day}: {count} contributions</title></rect>'
         )
 
+    svg.append(
+        '<g clip-path="url(#calendar-window)">'
+        '<rect x="-105" y="185" width="120" height="102" fill="url(#beam)" opacity="0" class="scan"/>'
+        '</g>'
+    )
     svg.append('<text x="28" y="317" class="heading">Weekly contributions · last 12 weeks</text>')
+    svg.append('<path d="M28 355H822 M28 385H822" stroke="#334766" stroke-dasharray="3 5"/>')
     svg.append('<path d="M28 415H822" stroke="#334766"/>')
     last_week = (days[-1][0] - sunday).days // 7
     first_week = last_week - 11
@@ -135,7 +171,7 @@ def render(days, stats):
         if count:
             svg.append(
                 f'<rect x="{x}" y="{414 - height}" width="50" height="{max(1, height)}" '
-                f'rx="4" fill="#70c6ff" class="bar" style="--delay:{index * .065:.3f}s">'
+                f'rx="4" fill="url(#bar-paint)" class="bar" style="--delay:{index * .11:.3f}s">'
                 f'<title>Week of {label}: {count} contributions</title></rect>'
             )
         svg.append(f'<text x="{x + 25}" y="{407 - height}" text-anchor="middle" class="muted">{count}</text>')
