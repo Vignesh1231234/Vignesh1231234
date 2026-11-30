@@ -183,5 +183,5 @@ def render(days, stats):
 if __name__ == "__main__":
     days = public_calendar()
     stats = snapshot()
-    asset = Path(__file__).resolve().parents[1] / "assets/profile/github-activity.svg"
+    asset = Path(__file__).resolve().parents[1] / "assets/profile/github-dashboard.svg"
     asset.write_text(render(days, stats), encoding="utf-8", newline="\n")

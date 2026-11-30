@@ -1,6 +1,6 @@
 ## GitHub statistics
 
-<img src="./assets/profile/github-activity.svg" alt="Animated GitHub statistics with a year of daily contributions, a 12-week activity chart, and public repository, follower, star, and fork totals" width="100%">
+<img src="./assets/profile/github-dashboard.svg" alt="Animated GitHub statistics with a year of daily contributions, a 12-week activity chart, and public repository, follower, star, and fork totals" width="100%">
 
 ## Skill badges
 
