@@ -16,11 +16,11 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## ðŸ“Œ Pinned Â· DRAVEN
+## 📌 Pinned · DRAVEN
 
 <p align="center">
   <a href="https://github.com/Vignesh1231234/DRAVEN">
-    <img src="https://raw.githubusercontent.com/Vignesh1231234/DRAVEN/main/docs/assets/banner.svg" alt="DRAVEN â€” Beyond Intelligence" width="100%">
+    <img src="https://raw.githubusercontent.com/Vignesh1231234/DRAVEN/main/docs/assets/banner.svg" alt="DRAVEN — Beyond Intelligence" width="100%">
   </a>
 </p>
 
@@ -33,7 +33,7 @@
 
 **A local-first, autonomous AI platform.** Real GGUF inference, 11 intelligence divisions, sandboxed tools, encrypted memory and a cinematic Three.js command center. No subscriptions, no artificial token limits.
 
-[**Open DRAVEN**](https://github.com/Vignesh1231234/DRAVEN) Â· [Animated README](https://github.com/Vignesh1231234/DRAVEN#readme)
+[**Open DRAVEN**](https://github.com/Vignesh1231234/DRAVEN) · [Animated README](https://github.com/Vignesh1231234/DRAVEN#readme)
 
 <img src="https://raw.githubusercontent.com/Vignesh1231234/DRAVEN/main/docs/assets/neural-core.svg" alt="DRAVEN runtime state machine" width="100%">
 
