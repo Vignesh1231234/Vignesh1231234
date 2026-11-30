@@ -11,7 +11,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from github_stats import snapshot
+from github_stats import LOGIN, snapshot
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets" / "terminal"
