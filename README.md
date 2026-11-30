@@ -16,9 +16,32 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## ðŸ“Œ Pinned Â· DRAVEN
+
+<p align="center">
+  <a href="https://github.com/Vignesh1231234/DRAVEN">
+    <img src="https://raw.githubusercontent.com/Vignesh1231234/DRAVEN/main/docs/assets/banner.svg" alt="DRAVEN â€” Beyond Intelligence" width="100%">
+  </a>
+</p>
+
 <div align="center">
 
-<img src="./assets/profile/neon-entrance-loop.svg" alt="Vignesh V — animated neon horizon with rotating rings, light trails, and a perspective grid" width="100%">
+[![DRAVEN](https://img.shields.io/badge/DRAVEN-Beyond%20Intelligence-7c4dff?style=for-the-badge)](https://github.com/Vignesh1231234/DRAVEN)
+![Inference](https://img.shields.io/badge/inference-llama.cpp%20%7C%20Ollama-2ea043?style=for-the-badge)
+![Tests](https://img.shields.io/badge/tests-13%20passing-2ea043?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-7c4dff?style=for-the-badge)
+
+**A local-first, autonomous AI platform.** Real GGUF inference, 11 intelligence divisions, sandboxed tools, encrypted memory and a cinematic Three.js command center. No subscriptions, no artificial token limits.
+
+[**Open DRAVEN**](https://github.com/Vignesh1231234/DRAVEN) Â· [Animated README](https://github.com/Vignesh1231234/DRAVEN#readme)
+
+<img src="https://raw.githubusercontent.com/Vignesh1231234/DRAVEN/main/docs/assets/neural-core.svg" alt="DRAVEN runtime state machine" width="100%">
+
+</div>
+
+<div align="center">
+
+<img src="./assets/profile/neon-entrance-loop.svg" alt="Vignesh V ΓÇö animated neon horizon with rotating rings, light trails, and a perspective grid" width="100%">
 
 [Still version](./assets/profile/neon-horizon-static.svg)
 
@@ -30,11 +53,11 @@
 
 # Vignesh V
 
-**Computer Science & Engineering · Backend Development · Cybersecurity**
+**Computer Science & Engineering ┬╖ Backend Development ┬╖ Cybersecurity**
 
 Computer Science & Engineering student specializing in backend development, cybersecurity, and applied AI. I build scalable, secure systems and browser-based tools, with a focus on reliable software design and practical machine learning.
 
-[**Launch Certificate Studio**](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/) · [Explore my repositories](https://github.com/Vignesh1231234?tab=repositories)
+[**Launch Certificate Studio**](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/) ┬╖ [Explore my repositories](https://github.com/Vignesh1231234?tab=repositories)
 
 <img src="./assets/profile/circuit-rush.svg" alt="Animated neon pulses race along three circuit tracks" width="100%">
 
@@ -47,10 +70,10 @@ Computer Science & Engineering student specializing in backend development, cybe
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/developer-terminal-static.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terminal/developer-terminal-light.svg">
-  <img src="./assets/terminal/developer-terminal.svg" alt="Neural-OS, Vignesh V’s animated developer terminal. It showcases his bio, stack, projects, and public GitHub stats. The neural network is a decorative simulation.">
+  <img src="./assets/terminal/developer-terminal.svg" alt="Neural-OS, Vignesh VΓÇÖs animated developer terminal. It showcases his bio, stack, projects, and public GitHub stats. The neural network is a decorative simulation.">
 </picture>
 
-[Open full size](./assets/terminal/developer-terminal.svg) · [Animated GIF](./assets/terminal/developer-terminal.gif) · [Static version](./assets/terminal/developer-terminal-static.svg)
+[Open full size](./assets/terminal/developer-terminal.svg) ┬╖ [Animated GIF](./assets/terminal/developer-terminal.gif) ┬╖ [Static version](./assets/terminal/developer-terminal-static.svg)
 
 <details>
 <summary>Read the terminal transcript</summary>
@@ -66,7 +89,7 @@ The boot messages, command execution, and neural core are decorative. The termin
 </details>
 
 
-## ⚡ Featured build · Certificate Studio
+## ΓÜí Featured build ┬╖ Certificate Studio
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/featured/certificate-studio-static.png">
@@ -83,7 +106,7 @@ Certificate Studio is a browser-based editor for updating recipient names on cer
 - **Match the original style.** Use the detected size and baseline from selectable PDF text. Reuse the embedded font when it contains the needed letters, or load your own font.
 - **Finish in the browser.** Preview the result, download a PNG, or save the selected page as a PDF through the print dialog.
 
-**[Try the live editor](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/)** · [Read the source and documentation](https://github.com/Vignesh1231234/certificate-studio)
+**[Try the live editor](https://certificate-studio-mwz7l2my.glazedvenus128.chatgpt.site/)** ┬╖ [Read the source and documentation](https://github.com/Vignesh1231234/certificate-studio)
 
 <div align="center">
 
@@ -95,7 +118,7 @@ Certificate Studio is a browser-based editor for updating recipient names on cer
 ![Pokemon coding - Pikachu typing, Pokeball spawning code](./pokemon-code.svg)
 ![3D rotating cube - crazy animation](./cube-3d.svg)
 ![Project burst - crazy animation](./project-burst.svg)
-## ◈ Project lab
+## Γùê Project lab
 
 ### Parallax Loom
 
@@ -125,18 +148,18 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 ![Neural pulse - crazy animation](./neural-pulse.svg)
 ![Galaxy spiral - crazy animation](./galaxy.svg)
-## What I’m exploring
+## What IΓÇÖm exploring
 
-| Area | Questions I’m interested in |
+| Area | Questions IΓÇÖm interested in |
 | --- | --- |
 | **Backend development** | How do you keep an application reliable as it grows? Where should validation and data processing live? |
 | **Cybersecurity** | What can file structure and metadata tell us about an unknown executable? How can we evaluate the quality of a detection? |
 | **Applied machine learning** | How do preprocessing and model choice affect the result? What makes generated data useful for an experiment? |
-| **Browser tools** | Which document workflows can run on the user’s device? How do you make the preview and export agree? |
+| **Browser tools** | Which document workflows can run on the userΓÇÖs device? How do you make the preview and export agree? |
 
 ## Tools from my projects
 
-| Tool | Where I’ve used it |
+| Tool | Where IΓÇÖve used it |
 | --- | --- |
 | **Python** and **Jupyter** | Machine-learning experiments and image preprocessing |
 | **JavaScript**, **HTML**, and **CSS** | Browser-based editing controls and live previews |
@@ -148,7 +171,7 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 ![Bleach - Ichigo Bankai Getsuga Tensho](./bleach-ichigo.svg)
 
-**Vignesh V · Bengaluru, India**
+**Vignesh V ┬╖ Bengaluru, India**
 
 [Browse all projects](https://github.com/Vignesh1231234?tab=repositories)
 
