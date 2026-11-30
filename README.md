@@ -28,7 +28,7 @@ Computer Science & Engineering student specializing in backend development, cybe
 
 [![GitHub followers](https://img.shields.io/github/followers/Vignesh1231234?style=flat-square)](https://github.com/Vignesh1231234?tab=followers) [![Stars across public repositories](https://img.shields.io/github/stars/Vignesh1231234?style=flat-square)](https://github.com/Vignesh1231234?tab=repositories)
 
-[Contribution calendar and activity](https://github.com/Vignesh1231234#contributions) · [Public repositories](https://github.com/Vignesh1231234
+[Contribution calendar](https://github.com/users/Vignesh1231234/contributions) · [Public repositories](https://github.com/Vignesh1231234
 ?tab=repositories)
 
 ## Skill badges
