@@ -3,6 +3,7 @@ name: Update profile terminal
 on:
   schedule:
     - cron: '23 5 * * *'
+    - cron: '23 0-4,6-23 * * *'
   workflow_dispatch:
 
 permissions:
@@ -22,20 +23,26 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install render dependencies
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 5 * * *'
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends fonts-dejavu-core
           python -m pip install Pillow==13.0.0
       - name: Refresh public GitHub statistics and render terminal
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 5 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/generate-terminal.py
+      - name: Render public contribution graphs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/generate-activity.py
       - name: Commit regenerated assets
         run: |
-          git add -- assets/terminal/developer-terminal.svg assets/terminal/developer-terminal-light.svg assets/terminal/developer-terminal.gif assets/terminal/developer-terminal-static.svg
+          git add -- assets/profile/github-activity.svg assets/terminal/developer-terminal.svg assets/terminal/developer-terminal-light.svg assets/terminal/developer-terminal.gif assets/terminal/developer-terminal-static.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public GitHub terminal stats'
+          git commit -m 'Refresh public GitHub statistics'
           git push
 

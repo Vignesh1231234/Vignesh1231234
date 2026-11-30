@@ -1,14 +1,6 @@
 ## GitHub statistics
 
-| Metric | Count |
-| --- | ---: |
-| Contributions in the past year | **88** |
-| Public repositories | **12** |
-| Followers | **0** |
-| Stars across public repositories | **0** |
-| Forks of public repositories | **0** |
-
-Public GitHub snapshot as of November 30, 2026.
+<img src="./assets/profile/github-activity.svg" alt="Animated GitHub statistics with a year of daily contributions, a 12-week activity chart, and public repository, follower, star, and fork totals" width="100%">
 
 ## Skill badges
 
