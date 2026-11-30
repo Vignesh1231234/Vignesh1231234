@@ -1,11 +1,14 @@
 ## GitHub statistics
 
-**12 public repositories** · Live follower and star counts below.
+| Metric | Count |
+| --- | ---: |
+| Contributions in the past year | **88** |
+| Public repositories | **12** |
+| Followers | **0** |
+| Stars across public repositories | **0** |
+| Forks of public repositories | **0** |
 
-[![GitHub followers](https://img.shields.io/github/followers/Vignesh1231234?style=flat-square)](https://github.com/Vignesh1231234?tab=followers) [![Stars across public repositories](https://img.shields.io/github/stars/Vignesh1231234?style=flat-square)](https://github.com/Vignesh1231234?tab=repositories)
-
-[Contribution calendar](https://github.com/users/Vignesh1231234/contributions) · [Public repositories](https://github.com/Vignesh1231234
-?tab=repositories)
+Public GitHub snapshot as of November 30, 2026.
 
 ## Skill badges
 
