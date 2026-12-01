@@ -177,3 +177,14 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 </div>
 
+## 🎧 Listening to
+
+[![Drake — Hold On, We're Going Home](https://img.shields.io/badge/Drake-Hold%20On%2C%20We%27re%20Going%20Home-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Drake%20Hold%20On%20We%27re%20Going%20Home)
+
+**Drake — Hold On, We're Going Home**
+
+- [Find it on Spotify](https://open.spotify.com/search/Drake%20Hold%20On%20We%27re%20Going%20Home)
+- [Find it on YouTube](https://www.youtube.com/results?search_query=Drake+Hold+On+We%27re+Going+Home)
+
+<sub>No background audio on GitHub profiles — this section links to the track so visitors can listen.</sub>
+
