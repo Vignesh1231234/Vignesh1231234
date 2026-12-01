@@ -179,12 +179,18 @@ This project uses a Wasserstein GAN to generate synthetic brain MRI images from 
 
 ## 🎧 Listening to
 
-[![Drake — Hold On, We're Going Home](https://img.shields.io/badge/Drake-Hold%20On%2C%20We%27re%20Going%20Home-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Drake%20Hold%20On%20We%27re%20Going%20Home)
+<p align="center">
+  <a href="https://open.spotify.com/search/Drake%20Hold%20On%20We%27re%20Going%20Home">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY-Drake%20%E2%80%94%20Hold%20On%2C%20We%27re%20Going%20Home-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=191414" alt="Play Drake — Hold On, We're Going Home on Spotify" width="520">
+  </a>
+</p>
 
-**Drake — Hold On, We're Going Home**
+<p align="center"><strong>Drake — Hold On, We're Going Home</strong></p>
 
-- [Find it on Spotify](https://open.spotify.com/search/Drake%20Hold%20On%20We%27re%20Going%20Home)
-- [Find it on YouTube](https://www.youtube.com/results?search_query=Drake+Hold+On+We%27re+Going+Home)
+<p align="center">
+  <a href="https://open.spotify.com/search/Drake%20Hold%20On%20We%27re%20Going%20Home">Spotify</a> ·
+  <a href="https://www.youtube.com/results?search_query=Drake+Hold+On+We%27re+Going+Home">YouTube</a>
+</p>
 
-<sub>No background audio on GitHub profiles — this section links to the track so visitors can listen.</sub>
+<p align="center"><sub>Centered, larger play button — but GitHub can't play audio inside a profile README; clicking opens the track in Spotify.</sub></p>
 
