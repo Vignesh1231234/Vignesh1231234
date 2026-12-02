@@ -32,14 +32,16 @@
 ## 🏆 Achievements
 
 <p align="center">
+  <b>Earned</b><br>
   <a href="https://github.com/Vignesh1231234?tab=achievements">
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Achievement: Quickdraw (earned)" width="110">
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Achievement: Quickdraw (earned)" width="120">
   </a>
 </p>
 
 <div align="center">
 
 ![Quickdraw](https://img.shields.io/badge/Quickdraw-⚡%20Earned%20·%20Closed%20an%20issue%2FPR%20within%205%20minutes-7c4dff?style=for-the-badge)
+![Pull Shark](https://img.shields.io/badge/Pull%20Shark-🦈%20Pending%20·%20Merged%20PRs%20(1%20so%20far)-2ea043?style=for-the-badge)
 
 </div>
 
@@ -51,8 +53,8 @@
 | Earned | Badge | Achievement |
 | :---: | :---: | :--- |
 | ✅ | <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="70"> | **Quickdraw** — closed an issue / PR within 5 minutes |
+| ⏳ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="70"> | **Pull Shark** — merged pull requests (1 merged, more open) |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="70"> | **YOLO** — merged a PR without a review |
-| ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="70"> | **Pull Shark** — merged pull requests |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="70"> | **Pair Extraordinaire** — co-authored commits |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="70"> | **Galaxy Brain** — accepted answers |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" width="70"> | **Starstruck** — repo with 16+ stars |
