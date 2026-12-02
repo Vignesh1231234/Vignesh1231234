@@ -16,6 +16,20 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## 🏆 Achievements
+
+<p align="center">
+  <a href="https://github.com/Vignesh1231234?tab=achievements">
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Achievement: Quickdraw" width="110">
+  </a>
+</p>
+
+<div align="center">
+
+![Quickdraw](https://img.shields.io/badge/Quickdraw-⚡%20Closed%20an%20issue%2FPR%20within%205%20minutes-7c4dff?style=for-the-badge)
+
+</div>
+
 ## 📌 Pinned · DRAVEN
 
 <p align="center">
