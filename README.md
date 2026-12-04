@@ -41,20 +41,22 @@
 <div align="center">
 
 ![Quickdraw](https://img.shields.io/badge/Quickdraw-⚡%20Earned%20·%20Closed%20an%20issue%2FPR%20within%205%20minutes-7c4dff?style=for-the-badge)
-![Pull Shark](https://img.shields.io/badge/Pull%20Shark-🦈%20Pending%20·%20Merged%20PRs%20(1%20so%20far)-2ea043?style=for-the-badge)
+[![Pull Shark status](https://img.shields.io/badge/Pull%20Shark-Award%20unconfirmed-7956CB?style=for-the-badge)](https://github.com/Vignesh1231234?tab=achievements)
 
 </div>
 
 <details>
-<summary><b>Achievement catalog — click to view on GitHub</b></summary>
+<summary><b>Achievement catalog and contribution links</b></summary>
 
 <br>
+
+GitHub's [official Achievements page](https://github.com/Vignesh1231234?tab=achievements) showed Quickdraw on December 4, 2026.
 
 | Earned | Badge | Achievement |
 | :---: | :---: | :--- |
 | ✅ | <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="70"> | **Quickdraw** — closed an issue / PR within 5 minutes |
-| ⏳ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="70"> | **Pull Shark** — merged pull requests (1 merged, more open) |
-| ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="70"> | **YOLO** — merged a PR without a review |
+| ⏳ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="70"> | **Pull Shark** — official award unconfirmed. [Public merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AVignesh1231234) |
+| ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="70"> | **YOLO** — official award unconfirmed. [Merged PR with no GitHub reviews](https://github.com/Vignesh1231234/stratum/pull/2) |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="70"> | **Pair Extraordinaire** — co-authored commits |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="70"> | **Galaxy Brain** — accepted answers |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" width="70"> | **Starstruck** — repo with 16+ stars |
