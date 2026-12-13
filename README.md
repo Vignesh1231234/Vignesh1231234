@@ -51,7 +51,12 @@
 
 <br>
 
-GitHub's [official Achievements page](https://github.com/Vignesh1231234?tab=achievements) lists Quickdraw and Pull Shark.
+[View my GitHub achievements](https://github.com/Vignesh1231234?tab=achievements)
+
+**Pull Shark milestones**
+
+- 2nd merged PR — [kaminmusic88-gif/promptforge#26](https://github.com/kaminmusic88-gif/promptforge/pull/26)
+- 16th merged PR — [Xylos-Labs/agent-memory-mini#84](https://github.com/Xylos-Labs/agent-memory-mini/pull/84)
 
 | Earned | Badge | Achievement |
 | :---: | :---: | :--- |
