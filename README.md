@@ -35,13 +35,14 @@
   <b>Earned</b><br>
   <a href="https://github.com/Vignesh1231234?tab=achievements">
     <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Achievement: Quickdraw (earned)" width="120">
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Achievement: Pull Shark (earned)" width="120">
   </a>
 </p>
 
 <div align="center">
 
 ![Quickdraw](https://img.shields.io/badge/Quickdraw-⚡%20Earned%20·%20Closed%20an%20issue%2FPR%20within%205%20minutes-7c4dff?style=for-the-badge)
-[![Pull Shark status](https://img.shields.io/badge/Pull%20Shark-Award%20unconfirmed-7956CB?style=for-the-badge)](https://github.com/Vignesh1231234?tab=achievements)
+[![Pull Shark earned](https://img.shields.io/badge/Pull%20Shark-Earned%20·%20Merged%20pull%20requests-2266CC?style=for-the-badge)](https://github.com/Vignesh1231234?tab=achievements)
 
 </div>
 
@@ -50,12 +51,12 @@
 
 <br>
 
-GitHub's [official Achievements page](https://github.com/Vignesh1231234?tab=achievements) showed Quickdraw on December 4, 2026.
+GitHub's [official Achievements page](https://github.com/Vignesh1231234?tab=achievements) lists Quickdraw and Pull Shark.
 
 | Earned | Badge | Achievement |
 | :---: | :---: | :--- |
 | ✅ | <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="70"> | **Quickdraw** — closed an issue / PR within 5 minutes |
-| ⏳ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="70"> | **Pull Shark** — official award unconfirmed. [Public merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AVignesh1231234) |
+| ✅ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="70"> | **Pull Shark** — unlocked December 6, 2026. [Public merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AVignesh1231234) |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="70"> | **YOLO** — official award unconfirmed. [Merged PR with no GitHub reviews](https://github.com/Vignesh1231234/stratum/pull/2) |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="70"> | **Pair Extraordinaire** — co-authored commits |
 | ⬜ | <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="70"> | **Galaxy Brain** — accepted answers |
